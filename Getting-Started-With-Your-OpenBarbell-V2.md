@@ -1,7 +1,7 @@
 <h2> Getting Started </h2>
-[[#toc|Back to Table of Contents]]
 
-<h3>EDIT Whats in the box...</h3>
+
+<h3>Whats in the box...</h3>
 1. One official Squats &amp; Science OpenBarbell V2 unit
 
 <img src="http://squatsandscience.com/wp-content/uploads/2015/07/OpenBarbell_V1_Announce_dark.png" height="169" width="300"> 
