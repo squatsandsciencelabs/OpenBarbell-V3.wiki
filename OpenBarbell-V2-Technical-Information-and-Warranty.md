@@ -45,7 +45,7 @@ We'll be writing a more detailed calibration method in the near future, but for 
 That's it! Go lift some weights, and make sure to sign up for [http://squatsandscience.com/velocity_tracking/ Squats &amp; Science Velocity Tracking] so we can help you optimize your training!
 
 <h2> Bluetooth Communication</h2>
-[[#toc|Back to Table of Contents]]
+
 
 What really unlocks some great potential with the OpenBarbell V2 is the ability to take the information off the unit for use online or in an app and to set configurable values. In order to accomplish this the device utilizes BLE (Bluetooth Low Energy) to talk with a paired phone.
 
@@ -431,17 +431,16 @@ In version 1.08 the default for the slowest instantaneous velocity is ~0.01 m/s 
 For a full table of values to send to the device for a given velocity see [[SlowestInstVelocity Table]]
 
 <h2> Setup At The Gym </h2>
-[[#toc|Back to Table of Contents]]
+
 
 <h2> Warranty </h2>
-[[#toc|Back to Table of Contents]]
+
 
 The Squats and Science OpenBarbell V2 is unlike most consumer devices available for purchase. It was made by a couple engineers who were fed up with the lack of accessibility for advanced training tools and decided to solve the problem themselves. That meant making something that works quickly and at low cost. Although we would love to continue to support our devices as long as you own them, we will only be making these in small batches and therefore unable to replace parts, dedicate a service team or absorb the costs of return shipping. We will stand by our product up to 14 days after receipt of the device, after which you can contact us for further support inquiries.
 
 OpenBarbell V2, like the name suggests, is also totally open source and Arduino compatible. Normal warranties prevent users from hacking their devices, but we encourage it. We do not wish to preclude you from modifying your device and we hope you have the ingenuity to create functionality that the community can take advantage of. We cannot however fix issues that arise from the modification or alteration of OpenBarbell, and we are not liable for repairs for said issues.
 
 <h2>Issue List </h2>
-[[#toc|Back to Table of Contents]]
 
 This is an evolving known bug list that will likely increase over the next few weeks and month. We cannot find or fix every issue in our firmware and hardware before it's sent out, but we did our best to make sure they were all identified and the serious issues were addressed.
 <h3>Peak velocity does not give accurate readings above 2.0 m/s</h3>
@@ -483,7 +482,7 @@ This is an evolving known bug list that will likely increase over the next few w
 </ul>
 
 <h2> Limitations </h2>
-[[#toc|Back to Table of Contents]]
+
 
 <strong>Limitations:</strong>
 
@@ -514,7 +513,7 @@ OpenBarbell V2 must be placed directly below where the bar will be moving in ord
 When our app is launched, it will transmit data in bulk to your device. Since OpenBarbell V2 utilizes the very low power Bluetooth 4.0 LE, our transmission rates cause a delay in the speed at which you can complete reps. To circumvent this issue, we have a high speed mode that sends about 1/5th of the bulk data to your device along with all of the OpenBarbell measurements you see on the OLED screen. What this means is in this mode, your app will be able to do simple graphs and math on your data as well as display the same info on your OpenBarbell screen, but it will not be able to do some more complicated features by default. That's why we've implemented High Precision Mode, where you get every single reading the device captures but it takes anywhere from 1 to 4 seconds to send it all to your device. This mode allows us to do much higher peak velocity readings (see out 2.0 m/s cap above), as well as very high resolution graphing and other features. This will be an option on the app that will activate this mode in the future.
 
 <h2> BOM </h2>
-[[#toc|Back to Table of Contents]]
+
 {| class = "wikitable"													
 |	Item Number	||	Part Number	||	Description	||	Material	||	Vendor	||	Link	||	QTY.
 |-													
@@ -573,7 +572,7 @@ When our app is launched, it will transmit data in bulk to your device. Since Op
 
 
 <h2> FCC Notification </h2>
-[[#toc|Back to Table of Contents]]
+
 
 <h3>What is this section even for?</h3>
 This section is a heads up to you, the users, and for our friends over at the FCC. The FCC has a monumental task of monitoring and managing a common resource that we all need, the electromagnetic spectrum. In order to make sure that everyone plays nicely in this area, a series of tests and certifications are necessary to ensure that our device won't negatively impact any other device. Below is some information pertinent to those tests as well as some guidelines if unexpected interference occurs.
@@ -615,6 +614,5 @@ OpenBarbell V2 is powered by a Nordic nRF51 series ultra low power SOC. This sys
 MORE COMING SOON.
 
 <h2> What we can do with Velocity Data </h2>
-[[#toc|Back to Table of Contents]]
 
 We're working hard on this - Come back soon!
