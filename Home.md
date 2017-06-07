@@ -6,7 +6,7 @@ Welcome to the wiki where you'll find all the information that you'll need to us
 
 <span class="plainlinks"> <p style="text-align: center;"><img src="http://squatsandscience.com/wp-content/uploads/2016/10/IMG_7664.jpg" width="600" height="360"></p></span>
 
-<p><a href="#OpenBarbell V1">OpenBarbell V1</a> Manual </p>
+<p><a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V1-FAQ">OpenBarbell V1</a> Manual </p>
 
 <span class="plainlinks"> <p style="text-align: center;"><img src="http://squatsandscience.com/wp-content/uploads/2016/02/20160201_183650.jpg" width="600" height="338"></p></span>
 
