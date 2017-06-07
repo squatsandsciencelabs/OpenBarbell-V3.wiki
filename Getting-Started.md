@@ -1,5 +1,5 @@
 <h2> Getting Started </h2>
-[[#toc|Back to Table of Contents]]
+
 
 <h3>Whats in the box...</h3>
 1. One official Squats &amp; Science OpenBarbell unit
