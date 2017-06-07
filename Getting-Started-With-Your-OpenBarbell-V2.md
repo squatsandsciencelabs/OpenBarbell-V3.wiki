@@ -92,7 +92,6 @@ See screen shots of the UI in the [http://squatsandscience.com/wikibarbell/index
 At rest, the green LED indicates the device is on, will blink every 2 seconds to catch your attention if it is inadvertently left on. The purpose of this LED can be modified by playing with our Arduino Code - https://github.com/seminolemuscle/V0.24 - for whatever you'd like.
 
 
-<img src="http://squatsandscience.com/wp-content/uploads/2016/04/Me0Bnbu-Imgur.gif"> 
 
 
 The red LED indicates the battery is being charged. When the LED turns off that means your battery is fully charged. If the LED is showing a less bright red than usual, don't worry. That's a bug with the LiPo battery charging chip and can usually be fixed by unplugging your device and plugging it back in. The red LED cannot be changed via firmware as it is connected directly to the LiPo charging chip and not the RFduino microcontroller.
