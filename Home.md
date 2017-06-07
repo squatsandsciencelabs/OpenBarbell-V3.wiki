@@ -14,6 +14,4 @@ Welcome to the wiki where you'll find all the information that you'll need to us
 
 <span class="plainlinks"> <p style="text-align: center;"><img src="http://squatsandscience.com/wp-content/uploads/2015/08/email_image.jpg" width="600" height="291"></p></span>
 
-== Getting started ==
 
-Consult the [//meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.
