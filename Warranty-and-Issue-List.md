@@ -52,7 +52,7 @@ This is an evolving known bug list that will likely increase over the next few w
 </ul>
 
 <h2> Limitations </h2>
-[[#toc|Back to Table of Contents]]
+
 
 <strong>Limitations:</strong>
 
@@ -83,7 +83,7 @@ OpenBarbell must be placed directly below where the bar will be moving in order 
 When our app is launched, it will transmit data in bulk to your device. Since OpenBarbell utilizes the very low power Bluetooth 4.0 LE, our transmission rates cause a delay in the speed at which you can complete reps. To circumvent this issue, we have a high speed mode that sends about 1/5th of the bulk data to your device along with all of the OpenBarbell measurements you see on the OLED screen. What this means is in this mode, your app will be able to do simple graphs and math on your data as well as display the same info on your OpenBarbell screen, but it will not be able to do some more complicated features by default. That's why we've implemented High Precision Mode, where you get every single reading the device captures but it takes anywhere from 1 to 4 seconds to send it all to your device. This mode allows us to do much higher peak velocity readings (see out 2.0 m/s cap above), as well as very high resolution graphing and other features. This will be an option on the app that will activate this mode in the future.
 
 <h2> BOM </h2>
-[[#toc|Back to Table of Contents]]
+
 {| class = "wikitable"													
 |	Item Number	||	Part Number	||	Description	||	Material	||	Vendor	||	Link	||	QTY.
 |-													
@@ -142,7 +142,7 @@ When our app is launched, it will transmit data in bulk to your device. Since Op
 
 
 <h2> FCC Notification </h2>
-[[#toc|Back to Table of Contents]]
+
 
 <h3>What is this section even for?</h3>
 This section is a heads up to you, the users, and for our friends over at the FCC. The FCC has a monumental task of monitoring and managing a common resource that we all need, the electromagnetic spectrum. In order to make sure that everyone plays nicely in this area, a series of tests and certifications are necessary to ensure that our device won't negatively impact any other device. Below is some information pertinent to those tests as well as some guidelines if unexpected interference occurs.
@@ -176,7 +176,7 @@ This equipment has been tested and found to comply with the limits for a class B
 In order to maintain compliance with FCC regulations, shielded cables must be used with this equipment. Operation with non-approved equipment or unshielded cables is likely to result in interference to radio and TV reception. The user is cautioned that changes and modifications made to the equipment without the approval of manufacturer could void the user's authority to operate this equipment.
 
 <h2> OpenBarbell V1.0 Specs </h2>
-[[#toc|Back to Table of Contents]]
+
 
 OpenBarbell is powered by a Nordic nRF51 series ultra low power SOC. This system is a combination of a 2.4 GHZ Bluetooth transceiver and a low power 32 bit ARM Cortex -M0 core. This package is mounted onto a board developed by RF Digital called the RFduino, which is Arduino compatible and FCC Module Certified for use in consumer electronics.
 
@@ -185,7 +185,7 @@ OpenBarbell is powered by a Nordic nRF51 series ultra low power SOC. This system
 MORE COMING SOON.
 
 <h2> What we can do with Velocity Data </h2>
-[[#toc|Back to Table of Contents]]
+
 
 We're working hard on this - Come back soon!
 
