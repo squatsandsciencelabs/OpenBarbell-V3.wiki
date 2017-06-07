@@ -71,7 +71,7 @@ Another three second hold turns off Invert Mode.
 Tapping the right button until you reach the end of your set will display the 'Delete Past Set' screen. If you chose to tap the right button once more, you will remove all previous rep data from device memory. Tapping the left button will preserve your rep data.
 
 <h2> Interacting with the Device </h2>
-[[#toc|Back to Table of Contents]]
+
 
 On the hardware side, OpenBarbell V2 has two input buttons that you can use to toggle between reps, reset rep memory, wake the screen, switch between Power Mode and Olympic Mode, and invert the device. It also has a power switch for (obviously) turning on and off power supply, a MicroUSB port for charging and uploading firmware, an OLED display for displaying device functionality to the user, and a string/string hook for measuring barbell velocity.
 
@@ -87,7 +87,7 @@ See screen shots of the UI in the [http://squatsandscience.com/wikibarbell/index
 &nbsp;
 
 <h2> Interpreting the LEDs </h2>
-[[#toc|Back to Table of Contents]]
+
 
 At rest, the green LED indicates the device is on, will blink every 2 seconds to catch your attention if it is inadvertently left on. The purpose of this LED can be modified by playing with our Arduino Code - https://github.com/seminolemuscle/V0.24 - for whatever you'd like.
 
@@ -103,7 +103,7 @@ The red LED indicates the battery is being charged. When the LED turns off that 
 
 
 <h2> Battery Life and Charging </h2>
-[[#toc|Back to Table of Contents]]
+
 
 The Squats and Science OpenBarbell V2 is equipped with a 1600 mAh battery. Let's put that in perspective.
 
@@ -162,7 +162,7 @@ We've added a blinking LED light to indicate when the device is left on. If you 
 &nbsp;
 
 <h2> Care Instructions </h2>
-[[#toc|Back to Table of Contents]]
+
 
 It's imperative that you care dearly for your brand new Squats &amp; Science OpenBarbell V2. Your new velocity measuring device is not indestructible, in fact there are several ways you can destroy your brand new strength tool during your workout. Here's our attempt at a comprehensive list of ways you can do just that.
 
