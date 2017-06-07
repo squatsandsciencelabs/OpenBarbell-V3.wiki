@@ -2,7 +2,7 @@ Welcome to WikiBarbell
 ---
 Welcome to the wiki where you'll find all the information that you'll need to use your devices, learn tips and tricks, and contribute to the community. 
 
-<p>Dive right in to the <a href="#OpenBarbell V2">OpenBarbell V2</a> Manual </p>
+<p>Dive right in to the <a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V2-FAQ">OpenBarbell V2</a> Manual </p>
 
 <span class="plainlinks"> <p style="text-align: center;"><img src="http://squatsandscience.com/wp-content/uploads/2016/10/IMG_7664.jpg" width="600" height="360"></p></span>
 
