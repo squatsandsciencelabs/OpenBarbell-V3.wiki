@@ -21,14 +21,14 @@ Consult the [//meta.wikimedia.org/wiki/Help:Contents User's Guide] for informati
 
 <h1> Under Construction </h1>
 <h2> What does OpenBarbell V2 Do? </h2>
-[[#toc|Back to Table of Contents]]
+
 
 OpenBarbell V2 is a low barrier-to-entry Velocity Based Training device. It enables lifters to track the velocity of barbell (or otherwise) exercises to they can do velocity based autoregulation training. This data has been used for decades by high level athletes and has yet to trickle down to the average lifter because of a perceived lack in demand. We disagree with that perspective and are dedicated to supplying athletes in strength sports with the same level of technology that athletes in other sports enjoy.
 
 Each Rev 2 device measures average velocity that has been validated against the best technology in velocity tracking. It also has the ability to display peak velocity, which has been greatly improved in comparison to OpenBarbell V1 and other tether-based velocity measurement systems. It also measures the duration of each lift in seconds, the total range of motion of each lift, and the spot at which you achieve your peak velocity (in %), time between sets, and with the new OpenBarbell App, the potential for much more. With successive firmware and software updates, OpenBarbell will earn more and more features that we will include in this live document.
 
 <h2> Frequently Asked Questions </h2>
-[[#toc|Back to Table of Contents]]
+
 
 <h3>Basic Info</h3>
 <blockquote>
