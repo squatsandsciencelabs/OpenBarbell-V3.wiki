@@ -14,13 +14,12 @@
 </ul>
 <h2>OpenBarbell V1</h2>
 <ul>
-<li><a href"https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V1-FAQ">FAQ</a></li>
-<li><a href"https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/Hacking">Hacking</a></li>
-<li><a href"https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/Loading-Code">Loading Code</a></li>
-<li><a href"https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/Warranty-and-Issue-List">Warranty and Issue List</a></li>
+<li><a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V1-FAQ">FAQ</a></li>
+<li><a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/Hacking">Hacking</a></li>
+<li><a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/Loading-Code">Loading Code</a></li>
+<li><a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/Warranty-and-Issue-List">Warranty and Issue List</a></li>
 </ul>
 <h2>OpenBarbell V0.25</h2>
 <ul>
-<li><a href"https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V0.25">General Overview</a></li>
-</ul>
-`
+<li><a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V0.25">General Overview</a></li>
+</ul>`
