@@ -1,6 +1,7 @@
 `<!DOCTYPE html>
 <html>
 <body>
+<h2><a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki">Home</h2>
 <h2>OpenBarbell V2</h2>
 <ul>
 <li><a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/Getting-Started-With-Your-OpenBarbell-V2">Getting Started</a></li>
