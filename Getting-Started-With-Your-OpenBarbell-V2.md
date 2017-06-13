@@ -165,7 +165,7 @@ We've added a blinking LED light to indicate when the device is left on. If you 
 
 It's imperative that you care dearly for your brand new Squats &amp; Science OpenBarbell V2. Your new velocity measuring device is not indestructible, in fact there are several ways you can destroy your brand new strength tool during your workout. Here's our attempt at a comprehensive list of ways you can do just that.
 
-<strong>EDIT Dropping weight on your device</strong>
+<strong> Dropping weight on your device</strong>
 
 It's very possible to drop a barbell or other implement on your OpenBarbell since it can be located directly below your exercise equipment of choice. OpenBarbell was not designed to live through this event and will surely break into quite a few pieces if this were to happen. To avoid this tragic occurrence, try to place OpenBarbell in a spot under your implement that is not in immediate crushing danger. For a barbell, do not place the unit below the weights themselves, rather to the side where there will be clearance in the case where it is dropped. Please also make sure to keep the device as close to the same position every time you use it, preferably with the string completely vertical (but not directly under the weights!).
 
@@ -176,7 +176,7 @@ In our tests we were able to both break the nylon string hook as well as cut the
 OpenBarbell V2 is meant to live in your gym bag, but it isn't a pair of squat shoes or wrist wraps. It should be kept away from heavy items like metal belt clips or wooden shoe soles, and should not be dropped onto the ground from any height without cushioning. A simple solution would be to put it in a side pocket of the gym bag that does not extend to the bottom of the bag, keep it in a dedicated draw string bag inside your gym bag, keep it inside a (dry) knee sleeve, or even toss it in a dedicated sock or coozie.
 <h3><strong>Battery maintenance</strong></h3>
 Make sure to see our [http://squatsandscience.com/wikibarbell/index.php?title=V1.0#Battery_Life_and_Charging Battery Life and Charging] section of the user manual. To summarize, we recommend not using a MicroUSB charger above 2.0 A supply current. We also do not recommend fully discharging your device, or leaving it on the charger for very elongated periods of time. To condition your battery, make sure to fully charge your device each time and discharge down to about 5% before recharging. Keep OpenBarbell away from temperatures above 110 degrees F or below 32 degrees F for extended periods of time.
-<h3><strong>EDIT Assembly/Disassembly</strong></h3>
+<h3><strong> Assembly/Disassembly</strong></h3>
 OpenBarbell V2 was designed to be fully serviceable. We understand parts in the device might need care every once in a while, but we cannot guarantee that skills of our customers in assembling and disassembling their device. That is why we cannot support any problems that occur due to our customers fixing their device themselves. Any issues found upon receipt of the device can be fixed by us for free within 14 days of the product arriving at your doorstep. If any disassembly is required after that, please contact us and we will work out an amicable solution to your repair needs.
 
 
