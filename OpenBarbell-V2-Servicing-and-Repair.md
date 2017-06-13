@@ -9,12 +9,7 @@ If your item breaks or is in need of a specific part, you have a couple of choic
 
 We hope you've noticed how sturdy OpenBarbell feels, but we hope you also know that this device is hand made by the Squats & Science team and isn't your ordinary consumer device. It was built to be kept in your gym bag and will last as long as you keep good care of it. Think of OpenBarbell as a fine hand made sports car.  It's beautiful, high performance and rock solid but you probably shouldn't go off-roading with it.
 
-<strong>Why is my spindle wobbly, and is that OK?</strong>
 
-We evaluated several manufacturing techniques for OpenBarbell. The laser cutter turned out to be our best bet for a high accuracy low cost device. The problem with laser cutters is the optics create a conical beam for cutting, not the super straight laser beam people imagine.
-
-Laser beam cutting edge.
-This causes the edge of some parts to be a little crooked, and moving parts to be a little wobbly. We evaluated this fact when deciding to use laser cutting for our manufacturing and it doesn't effect the accuracy or consistency of our device in any way. For more information about how our device works, see the "How does the device work" question.
 </blockquote>
 <h3>Hacking your device</h3>
 <blockquote>
