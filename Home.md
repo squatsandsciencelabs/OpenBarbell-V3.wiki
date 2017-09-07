@@ -4,7 +4,9 @@ Welcome to the wiki where you'll find all the information that you'll need to us
 
 <p>Dive right in to the <a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V2-FAQ">OpenBarbell V3</a> Manual </p>
 
-<p><a href="http://squatsandscience.com/wp-content/uploads/2017/05/Transparency_dithered.png">OpenBarbell V2</a> Manual </p>
+<span class="plainlinks"> <p style="text-align: center;"><img src="http://squatsandscience.com/wp-content/uploads/2017/05/Transparency_dithered.png" width="600" height="360"></p></span>
+
+<p><a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V2-FAQ">OpenBarbell V2</a> Manual </p>
 
 <span class="plainlinks"> <p style="text-align: center;"><img src="http://squatsandscience.com/wp-content/uploads/2016/10/IMG_7664.jpg" width="600" height="360"></p></span>
 
