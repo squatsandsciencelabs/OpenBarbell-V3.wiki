@@ -26,7 +26,7 @@ The Squats and Science OpenBarbell is unlike most consumer devices available for
 
 OpenBarbell, like the name suggests, is also totally open source and Arduino compatible. Normal warranties prevent users from hacking their devices, but we encourage it. We do not wish to preclude you from modifying your device and we hope you have the ingenuity to create functionality that the community can take advantage of.
 
-That being said, we do plan on helping our owners wherever we can. Any questions you have about your device can (or may already) be answered in the [http://squatsandscience.com/forums/forum/openbarbell-buildlog/owners/ Owners forum]. If the forum doesn't help and you're feeling frustrated you can also send an email to the dedicated account rep1support@squatsandscience.com. This service will never expire and as long as we have fingers (and money to pay for hosting) we will be replying to your forum posts.
+That being said, we do plan on helping our owners wherever we can. Any questions you have about your device can (or may already) be answered in the <a href="http://squatsandscience.com/forums/forum/openbarbell-buildlog/owners/"> Owners forum </a>. If the forum doesn't help and you're feeling frustrated you can also send an email to the dedicated account rep1support@squatsandscience.com. This service will never expire and as long as we have fingers (and money to pay for hosting) we will be replying to your forum posts.
 
 <strong>What does OpenBarbell do?</strong>
 
@@ -135,9 +135,9 @@ This causes the edge of some parts to be a little crooked, and moving parts to b
 
 <nowiki>** DISCLAIMER: WE DO NOT RECOMMEND YOU TAKE APART YOUR DEVICE **</nowiki>
 
-We're glad you asked! OpenBarbell V2 is Arduino compatible, has a totally open source design and a completely open source app (if it's not released, we're working on it!). That means there are a ton of ways you can tinker with your device! The best place to start is the [http://squatsandscience.com/wikibarbell/index.php?title=V0.25#Instructions V0.25 Instructions], which will show you how the meat of an OpenBarbell is made.
+We're glad you asked! OpenBarbell V2 is Arduino compatible, has a totally open source design and a completely open source app (if it's not released, we're working on it!). That means there are a ton of ways you can tinker with your device! The best place to start is the <a href="http://squatsandscience.com/wikibarbell/index.php?title=V0.25#Instructions"> V0.25 Instructions</a>, which will show you how the meat of an OpenBarbell is made.
 
-If you're looking to hack the firmware head over to the [https://github.com/RFduino/RFduino/blob/master/README.md RFduino Readme on GitHub] to get started. You can play with the velocity detection algorithm, send more robust velocity data to the app, display all kinds of information to the screen, program visual cues at certain points of the lift, create a visual metronome for tempo squats, the opportunities are endless!
+If you're looking to hack the firmware head over to the <a href="https://github.com/RFduino/RFduino/blob/master/README.md" RFduino Readme on GitHub</a> to get started. You can play with the velocity detection algorithm, send more robust velocity data to the app, display all kinds of information to the screen, program visual cues at certain points of the lift, create a visual metronome for tempo squats, the opportunities are endless!
 
 If you're looking to hack the app, which is where we think the most exciting features can be implemented, check back here soon for more information as we are deep into development as we speak. If you think you can help the team we'd love to hear from you, send us an email at contact@squatsandscience.com.
 
@@ -149,7 +149,7 @@ Remember, OpenBarbell V2 doesn't have a standard warranty. It comes with very li
 
 <strong>Hardware:</strong>
 
-If you decide to modify the hardware and break something, we will do our best to make you replacement parts (at close to cost) but we cannot guarantee you parts or fix your device for you for free. We build the device to last, but we can't compensate for your possible lack of DIY skills. If you NEED to hack the hardware or manufacture your own replacement parts, our housing and PCB CAD files are all available via our [https://github.com/seminolemuscle GitHub page]. The V2.0 and V1.0 units share the same PCB.
+If you decide to modify the hardware and break something, we will do our best to make you replacement parts (at close to cost) but we cannot guarantee you parts or fix your device for you for free. We build the device to last, but we can't compensate for your possible lack of DIY skills. If you NEED to hack the hardware or manufacture your own replacement parts, our housing and PCB CAD files are all available via our <a href="https://github.com/seminolemuscle"> GitHub page </a>. The V2.0 and V1.0 units share the same PCB.
 
 <strong>Firmware & Electronics:</strong>
 
