@@ -175,7 +175,7 @@ One OpenBarbell V2
 <ol>
 <li>Follow the guide [https://github.com/RFduino/RFduino here] (scroll down) to both install the Arduino IDE (if you haven't already) and RFduino compatibility.</li>
 <li>Grab the latest firmware from our [https://github.com/seminolemuscle/V1.0 GitHub].
-<li>Download the [http://squatsandscience.com/wp-content/uploads/2015/07/OpenBarbell-Libraries-1.zip OpenBarbell V2 required libraries] and paste them into your Arduino libraries folder.
+<li>Download the <a href=http://squatsandscience.com/wp-content/uploads/2015/07/OpenBarbell-Libraries-1.zip> OpenBarbell V2 required libraries and paste them into your Arduino libraries folder.</a>
 <li>Use Git to clone or [https://github.com/fullerth/Filters/archive/bb959e7.zip unzip a copy] of the [https://github.com/fullerth/Filters Filters Library] into your Arduino libraries folder.
 <li>Put together your breadboard
 <ol>
