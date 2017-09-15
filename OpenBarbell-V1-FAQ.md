@@ -174,9 +174,9 @@ One OpenBarbell V2
 
 <ol>
 <li>Follow the guide <a href="https://github.com/RFduino/RFduino"> here </a> (scroll down) to both install the Arduino IDE (if you haven't already) and RFduino compatibility.</li>
-<li>Grab the latest firmware from our [https://github.com/seminolemuscle/V1.0 GitHub].
+<li>Grab the latest firmware from our <a href="https://github.com/seminolemuscle/V1.0 GitHub].
 <li>Download the <a href=http://squatsandscience.com/wp-content/uploads/2015/07/OpenBarbell-Libraries-1.zip> OpenBarbell V2 required libraries and paste them into your Arduino libraries folder.</a>
-<li>Use Git to clone or <a href="https://github.com/fullerth/Filters/archive/bb959e7.zip unzip a copy] of the [https://github.com/fullerth/Filters Filters Library> into your Arduino libraries folder.</a>
+<li>Use Git to clone or <a href="https://github.com/fullerth/Filters/archive/bb959e7.zip"> unzip a copy </a> of the <a href="https://github.com/fullerth/Filters"> Filters Library </a> into your Arduino libraries folder.</a>
 <li>Put together your breadboard
 <ol>
 <li>Wire the MicroUSB breakout to the RFduino USB Shield in the following configuration (MicroUSB Breakout --> RFduino USB Shield) <img src="http://squatsandscience.com/wp-content/uploads/2015/07/RFduino-USB-Shield-schematic.png"> see the RFduino USB Shield schematic here
