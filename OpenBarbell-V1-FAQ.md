@@ -163,17 +163,17 @@ Updating firmware is a little involved, and not for the faint of heart. If you'r
 
 One OpenBarbell V2
 
-[https://www.sparkfun.com/products/10031 One MicroUSB Breakout Board]
+<a href="https://www.sparkfun.com/products/10031"> One MicroUSB Breakout Board </a>
 
-[http://www.rfduino.com/product/rfd22121-usb-shield-for-rfduino/ One RFduino USB Shield] (or other FTDI board)
+<a href="http://www.rfduino.com/product/rfd22121-usb-shield-for-rfduino/"> One RFduino USB Shield </a> (or other FTDI board)
 
-[https://www.sparkfun.com/products/12002 One Breadboard]
+<a href="https://www.sparkfun.com/products/12002"> One Breadboard </a>
 
-[https://www.sparkfun.com/products/12794 Jumper Wires]
+<a href="https://www.sparkfun.com/products/12794"> Jumper Wires </a>
 
 
 <ol>
-<li>Follow the guide [https://github.com/RFduino/RFduino here] (scroll down) to both install the Arduino IDE (if you haven't already) and RFduino compatibility.</li>
+<li>Follow the guide <a href="https://github.com/RFduino/RFduino"> here </a> (scroll down) to both install the Arduino IDE (if you haven't already) and RFduino compatibility.</li>
 <li>Grab the latest firmware from our [https://github.com/seminolemuscle/V1.0 GitHub].
 <li>Download the <a href=http://squatsandscience.com/wp-content/uploads/2015/07/OpenBarbell-Libraries-1.zip> OpenBarbell V2 required libraries and paste them into your Arduino libraries folder.</a>
 <li>Use Git to clone or <a href="https://github.com/fullerth/Filters/archive/bb959e7.zip unzip a copy] of the [https://github.com/fullerth/Filters Filters Library> into your Arduino libraries folder.</a>
