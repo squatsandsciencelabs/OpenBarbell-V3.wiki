@@ -22,4 +22,4 @@
 <h2>OpenBarbell V0.25</h2>
 <ul>
 <li><a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V0.25">General Overview</a></li>
-</ul>`
+</ul>
