@@ -137,7 +137,7 @@ This causes the edge of some parts to be a little crooked, and moving parts to b
 
 We're glad you asked! OpenBarbell V2 is Arduino compatible, has a totally open source design and a completely open source app (if it's not released, we're working on it!). That means there are a ton of ways you can tinker with your device! The best place to start is the <a href="http://squatsandscience.com/wikibarbell/index.php?title=V0.25#Instructions"> V0.25 Instructions</a>, which will show you how the meat of an OpenBarbell is made.
 
-If you're looking to hack the firmware head over to the <a href="https://github.com/RFduino/RFduino/blob/master/README.md" RFduino Readme on GitHub</a> to get started. You can play with the velocity detection algorithm, send more robust velocity data to the app, display all kinds of information to the screen, program visual cues at certain points of the lift, create a visual metronome for tempo squats, the opportunities are endless!
+If you're looking to hack the firmware head over to the <a href="https://github.com/RFduino/RFduino/blob/master/README.md">RFduino Readme on GitHub</a> to get started. You can play with the velocity detection algorithm, send more robust velocity data to the app, display all kinds of information to the screen, program visual cues at certain points of the lift, create a visual metronome for tempo squats, the opportunities are endless!
 
 If you're looking to hack the app, which is where we think the most exciting features can be implemented, check back here soon for more information as we are deep into development as we speak. If you think you can help the team we'd love to hear from you, send us an email at contact@squatsandscience.com.
 
@@ -174,7 +174,7 @@ One OpenBarbell V2
 
 <ol>
 <li>Follow the guide <a href="https://github.com/RFduino/RFduino"> here </a> (scroll down) to both install the Arduino IDE (if you haven't already) and RFduino compatibility.</li>
-<li>Grab the latest firmware from our <a href="https://github.com/seminolemuscle/V1.0 GitHub].
+<li>Grab the latest firmware from our <a href="https://github.com/seminolemuscle/V1.0 GitHub</a>.
 <li>Download the <a href=http://squatsandscience.com/wp-content/uploads/2015/07/OpenBarbell-Libraries-1.zip> OpenBarbell V2 required libraries and paste them into your Arduino libraries folder.</a>
 <li>Use Git to clone or <a href="https://github.com/fullerth/Filters/archive/bb959e7.zip"> unzip a copy </a> of the <a href="https://github.com/fullerth/Filters"> Filters Library </a> into your Arduino libraries folder.</a>
 <li>Put together your breadboard
@@ -197,7 +197,7 @@ One OpenBarbell V2
 </blockquote>
 
 <h2> Getting Started </h2>
-[[#toc|Back to Table of Contents]]
+
 
 <h3>Whats in the box...</h3>
 1. One official Squats &amp; Science OpenBarbell unit
@@ -269,7 +269,7 @@ Another three second hold turns off Invert Mode.
 Tapping the right button until you reach the end of your set will display the 'Delete Past Set' screen. If you chose to tap the right button once more, you will remove all previous rep data from device memory. Tapping the left button will preserve your rep data.
 
 <h2> Interacting with the Device </h2>
-[[#toc|Back to Table of Contents]]
+
 
 On the hardware side, OpenBarbell has two input buttons that you can use to toggle between reps, reset rep memory, wake the screen, switch between Power Mode and Olympic Mode, and invert the device. It also has a power switch for (obviously) turning on and off power supply, a MicroUSB port for charging and uploading firmware, an OLED display for displaying device functionality to the user, and a string/string hook for measuring barbell velocity.
 
@@ -280,12 +280,12 @@ On the hardware side, OpenBarbell has two input buttons that you can use to togg
 
 &nbsp;
 
-See screen shots of the UI in the [http://squatsandscience.com/wikibarbell/index.php?title=V1.0#Getting_Started Getting Started] section.
+See screen shots of the UI in the <a href="http://squatsandscience.com/wikibarbell/index.php?title=V1.0#Getting_Started"> Getting Started </a> section.
 
 &nbsp;
 
 <h2> Interpreting the LEDs </h2>
-[[#toc|Back to Table of Contents]]
+
 
 At rest, the green LED indicates the device is on, will blink every 2 seconds to catch your attention if it is inadvertently left on. The purpose of this LED can be modified by playing with our Arduino Code - https://github.com/seminolemuscle/V0.24 - for whatever you'd like.
 
@@ -301,7 +301,7 @@ The red LED indicates the battery is being charged. When the LED turns off that 
 
 
 <h2> Battery Life and Charging </h2>
-[[#toc|Back to Table of Contents]]
+
 
 The Squats and Science OpenBarbell is equipped with a 1000 mAh battery. Let's put that in perspective.
 
@@ -360,7 +360,7 @@ We've added a blinking LED light to indicate when the device is left on. If you 
 &nbsp;
 
 <h2> Care Instructions </h2>
-[[#toc|Back to Table of Contents]]
+
 
 It's imperative that you care dearly for your brand new Squats &amp; Science OpenBarbell. Your new velocity measuring device is not indestructible, in fact there are several ways you can destroy your brand new strength tool during your workout. Here's our attempt at a comprehensive list of ways you can do just that.
 
@@ -370,11 +370,11 @@ It's very possible to drop a barbell or other implement on your OpenBarbell sinc
 
 &nbsp;
 <h3><strong>Crushing the string hook/cutting the kevlar string</strong></h3>
-In our tests we were able to both break the nylon string hook as well as cut the kevlar string by pinching it between sharp knurling and a metal rack hook. To ameliorate this occurrence, [https://www.domainracer.com/cheap-web-hosting.php best cheap web hosting] we shipped each unit with a fabric lanyard that can be looped around the bar and hooked onto the device. This way, the string can still be mounted inside the barbell collar for barbell exercise so it does not need to be repeatedly removed between weight changes. If you do not like this mounting configuration and would rather mount it directly onto the bar without the lanyard, we recommend you do so outside of the weights to reduce the chance of wear and tear due to knurling and contact between the bar and rack.
+In our tests we were able to both break the nylon string hook as well as cut the kevlar string by pinching it between sharp knurling and a metal rack hook. To ameliorate this occurrence, <a href="https://www.domainracer.com/cheap-web-hosting.php">best cheap web hosting </a> we shipped each unit with a fabric lanyard that can be looped around the bar and hooked onto the device. This way, the string can still be mounted inside the barbell collar for barbell exercise so it does not need to be repeatedly removed between weight changes. If you do not like this mounting configuration and would rather mount it directly onto the bar without the lanyard, we recommend you do so outside of the weights to reduce the chance of wear and tear due to knurling and contact between the bar and rack.
 <h3><strong>Transporting OpenBarbell</strong></h3>
 OpenBarbell is meant to live in your gym bag, but it isn't a pair of squat shoes or wrist wraps. It should be kept away from heavy items like metal belt clips or wooden shoe soles, and should not be dropped onto the ground from any height without cushioning. A simple solution would be to put it in a side pocket of the gym bag that does not extend to the bottom of the bag, keep it in a dedicated draw string bag inside your gym bag, keep it inside a (dry) knee sleeve, or even toss it in a dedicated sock or coozie.
 <h3><strong>Battery maintenance</strong></h3>
-Make sure to see our [http://squatsandscience.com/wikibarbell/index.php?title=V1.0#Battery_Life_and_Charging Battery Life and Charging] section of the user manual. To summarize, we recommend not using a MicroUSB charger above 2.0 A supply current. We also do not recommend fully discharging your device, or leaving it on the charger for very elongated periods of time. To condition your battery, make sure to fully charge your device each time and discharge down to about 5% before recharging. Keep OpenBarbell away from temperatures above 110 degrees F or below 32 degrees F for extended periods of time.
+Make sure to see our <a href="http://squatsandscience.com/wikibarbell/index.php?title=V1.0#Battery_Life_and_Charging"> Battery Life and Charging </a> section of the user manual. To summarize, we recommend not using a MicroUSB charger above 2.0 A supply current. We also do not recommend fully discharging your device, or leaving it on the charger for very elongated periods of time. To condition your battery, make sure to fully charge your device each time and discharge down to about 5% before recharging. Keep OpenBarbell away from temperatures above 110 degrees F or below 32 degrees F for extended periods of time.
 <h3><strong>Assembly/Disassembly</strong></h3>
 OpenBarbell was designed to be fully serviceable. We understand parts in the device might need care every once in a while, but we cannot guarantee that skills of our customers in assembling and disassembling their device. That is why we cannot support any problems that occur due to our customers fixing their device themselves. Any issues found upon receipt of the device can be fixed by us for free within 14 days of the product arriving at your doorstep. If any disassembly is required after that, please contact us and we will work out an amicable solution to your repair needs.
 <h3><strong>Safe magnetic mounting of OpenBarbell</strong></h3>
@@ -382,22 +382,22 @@ It is possible to damage OpenBarbell if it is carelessly mounted onto a hard fer
 
 If mounting the device in invert mode, it is very important to make sure it has a very secure mounting spot for all four magnets, and that it is not being pulled by the string at an odd angle as to introduce a lateral force that can remove one side of the device from its mounting position. Unless that is achievable, we do not recommend inverting your device.
 <h3><strong>Caring for the Housing</strong></h3>
-The exterior and many of the internal parts of the device are made from a cast Acrylic - also known as Plexiglass, Lucite and Acylite. With proper care this device should be able to last for years to come, [https://www.domainracer.com/reseller-hosting.php unlimited reseller hosting] however acrylic is susceptible to scratches and abrasions as well as damage from some chemicals.
+The exterior and many of the internal parts of the device are made from a cast Acrylic - also known as Plexiglass, Lucite and Acylite. With proper care this device should be able to last for years to come, <a href="https://www.domainracer.com/reseller-hosting.php"> unlimited reseller hosting </a> however acrylic is susceptible to scratches and abrasions as well as damage from some chemicals.
 
 Most of the superficial dirt and grime that the OpenBarbell will pick up can be wiped away with a mild solution of soap, water and a rag. This device is by no means water-proof but will withstand a very lightly damp rag (just stay away from the buttons, usb, and switch!). If you want to do some heavier cleaning then we have to take some precautions. The best way to clean cast Acrylic is with products specifically designed for cleaning cast Acrylic such as Novus No. 1 or Brillianize. <strong>It is important to NEVER use cleaning solutions with Ammonia (such as Windex or Formula 409), gasoline, denatured alcohol (paint thinner), carbon tetrachloride, or acetone!</strong> All of these product will cause the Acrylic to Craze with minute cracks.
 
 <h2> Loading Code </h2>
-[[#toc|Back to Table of Contents]]
 
-The purpose of this brief tutorial is to demonstrate how to upload code to an OpenBarbell unit made at home, or modified by an owner. Before we begin, please read our [http://squatsandscience.com/wikibarbell/index.php?title=V1.0#Warranty Warranty]
+
+The purpose of this brief tutorial is to demonstrate how to upload code to an OpenBarbell unit made at home, or modified by an owner. Before we begin, please read our <a href="http://squatsandscience.com/wikibarbell/index.php?title=V1.0#Warranty"> Warranty </a>
 
 &nbsp;
 
 To load code on your device you need a few things:
 <ol>
 	<li>Female to male USB cord</li>
-	<li>[http://www.rfduino.com/product/rfd22121-usb-shield-for-rfduino/ RFduino USB Breakout Board] ([http://forum.rfduino.com/index.php?topic=75.0  or another FTDI Breakout Board]</li>
-	<li>[https://www.sparkfun.com/products/10031 MicroUSB Breakout Board] (or you can find one online that requires no soldering)</li>
+	<li><a href="http://www.rfduino.com/product/rfd22121-usb-shield-for-rfduino/"> RFduino USB Breakout Board </a> (<a href="http://forum.rfduino.com/index.php?topic=75.0"> or another FTDI Breakout Board </a></li>
+	<li><a href="https://www.sparkfun.com/products/10031 MicroUSB Breakout Board"> (or you can find one online that requires no soldering) </a></li>
 	<li>Breadboard</li>
 	<li>Female to male breadboard jumper wires</li>
 </ol>
@@ -413,11 +413,11 @@ VUSB above is the vertical USB port on the top of OpenBarbell. This will match w
 
 &nbsp;
 
-Once that is set up, you should head over to the [https://github.com/RFduino/RFduino Getting Started page of the Rfduino Github]. That will walk you through downloading and setting up an RFduino compatible version of the Arduino IDE. You can run a default RFduino example to blink the OpenBarbell LED on pin 2. If you can get that to work, you're ready to download our code and libraries. Several of them are slightly modified to fit our exact needs, or to fix a few issues we found along the way. [http://squatsandscience.com/wp-content/uploads/2016/03/OpenBarbell-Libraries-Modified.zip You can find the modified libraries here]. Place them alongside your other Arduino libraries in your installation folder.
+Once that is set up, you should head over to the <a href="https://github.com/RFduino/RFduino"> Getting Started page of the Rfduino Github </a>. That will walk you through downloading and setting up an RFduino compatible version of the Arduino IDE. You can run a default RFduino example to blink the OpenBarbell LED on pin 2. If you can get that to work, you're ready to download our code and libraries. Several of them are slightly modified to fit our exact needs, or to fix a few issues we found along the way. <a href="http://squatsandscience.com/wp-content/uploads/2016/03/OpenBarbell-Libraries-Modified.zip You can find the modified libraries here</a>. Place them alongside your other Arduino libraries in your installation folder.
 
 &nbsp;
 
-Last but not least, grab our firmware off of GitHub and upload it onto your device. [https://github.com/seminolemuscle/V1.0/blob/BlueToothFloatingPt/Arduino%20Code/OpenBarbellV1.0/OpenBarbellV1.0.ino Our latest revision can be found here].
+Last but not least, grab our firmware off of GitHub and upload it onto your device. <a href="https://github.com/seminolemuscle/V1.0/blob/BlueToothFloatingPt/Arduino%20Code/OpenBarbellV1.0/OpenBarbellV1.0.ino"> Our latest revision can be found here </a>.
 
 &nbsp;
 
@@ -430,10 +430,10 @@ We'll be writing a more detailed calibration method in the near future, but for 
 	<li>Next, divide each caliper displacement by the corresponding number of encoder readings. This will give you a new tic length. Average each of your recorded tic lengths (since you did the measurement several times) and this will be your new ticLength variable on line 56 of our code.</li>
 	<li></li>
 </ol>
-That's it! Go lift some weights, and make sure to sign up for [http://squatsandscience.com/velocity_tracking/ Squats &amp; Science Velocity Tracking] so we can help you optimize your training!
+That's it! Go lift some weights, and make sure to sign up for <a href="http://squatsandscience.com/velocity_tracking/"> Squats &amp; Science Velocity Tracking</a> so we can help you optimize your training!
 
 <h2>Bluetooth Communication</h2>
-[[#toc|Back to Table of Contents]]
+
 
 What really unlocks some great potential with the OpenBarbell is the ability to take the information off the unit for use online or in an app and to set configurable values. In order to accomplish this the device utilizes BLE (Bluetooth Low Energy) to talk with a paired phone.
 
@@ -481,7 +481,7 @@ For example,  say we wanted to send two DTs worth of information to the device. 
 <p style="text-align: center;"><strong><span style="color: #99cc00;">***END TRANSMISSION***</span></strong></p>
 This would be fine and it would work for such a short string but when we start having to send over many hundreds of values it can really slow things down. We can save on transmission time by compressing both DTs into one message...here's the underlying principle...
 
-The data type that BLE uses to send its data is called a Floating Point Number - [https://en.wikipedia.org/wiki/Single-precision_floating-point_format Here's a good write up on Floating Point Numbers from Wikipedia]. In it's simplest embodiment, the floating point number can represent a value with 8 locations for digits where we can choose to put the decimal place wherever we would like within/outside those 8 locations. See the picture below for an explanation...
+The data type that BLE uses to send its data is called a Floating Point Number - <a href="https://en.wikipedia.org/wiki/Single-precision_floating-point_format"> Here's a good write up on Floating Point Numbers from Wikipedia</a>. In it's simplest embodiment, the floating point number can represent a value with 8 locations for digits where we can choose to put the decimal place wherever we would like within/outside those 8 locations. See the picture below for an explanation...
 
 &nbsp;
 
@@ -511,7 +511,7 @@ FANTASTIC! We did it, right?! Yeah, of course we did! So we've been talking a lo
 
 One of the main things measured on the device is the amount of time in microseconds between "ticks" of the encoder. Yeah, microseconds, as in there are 1 million of them per second. As you can imagine that number gets very large very fast - this number can actually get up to 4,294,967,296 which is ~4.3 trillion microseconds or about ~4,294 seconds or ~72 minutes.
 
-For a realistic scenario, let's say the average speed of a 1 meter ROM lift is .75 m/s. Some simple math tells us that the time of the lift is about 1.33 seconds [(1 meter)/(.75 meter/second)=~1.33 seconds]. We can do some more math to calculate how many ticks occurred during that lift since we know there are roughly 2.667 mm/tick to figure out there was roughly 374 ticks [1 meter = 1000 mm --&gt; (1000 mm)/(2.667 mm/tick)= ~374 ticks]. If we take the amount of time for the lift, 1.33 seconds, and divide by the number of ticks, 374, we will get to an average length of time between the ticks of, (1.33 seconds)/(374 ticks)=.00355615 seconds/tick or (if we multiply by 1,000,000 microseconds/second) about ~3556 microseconds/tick. Now that we know the average dt between ticks lets pick some numbers around that average for a sample transmission - Let's say 3550, 4267, 3000, 3687
+For a realistic scenario, let's say the average speed of a 1 meter ROM lift is .75 m/s. Some simple math tells us that the time of the lift is about 1.33 seconds 1 meter)/(.75 meter/second)=~1.33 seconds. We can do some more math to calculate how many ticks occurred during that lift since we know there are roughly 2.667 mm/tick to figure out there was roughly 374 ticks 1 meter = 1000 mm --&gt; (1000 mm)/(2.667 mm/tick)= ~374 ticks. If we take the amount of time for the lift, 1.33 seconds, and divide by the number of ticks, 374, we will get to an average length of time between the ticks of, (1.33 seconds)/(374 ticks)=.00355615 seconds/tick or (if we multiply by 1,000,000 microseconds/second) about ~3556 microseconds/tick. Now that we know the average dt between ticks lets pick some numbers around that average for a sample transmission - Let's say 3550, 4267, 3000, 3687
 
 If we apply the above compression the data transmission would look like this...
 <p style="text-align: center;"><strong><span style="color: #99cc00;">***START TRANSMISSION***</span></strong></p>
@@ -544,7 +544,7 @@ So, for one final example - if we want to send the following values... 1963, 193
 <h4>-<span class="match">9876</span></h4>
 <blockquote>This is a unique number sequence to signify that the "Compressed Bulk Data" transmission will now begin</blockquote>
 <h4>**"COMPRESSED" BULK DATA**</h4>
-<blockquote>This is the compressed bulk data - this will be a snapshot of some or all of the DTs between ticks - see [http://squatsandscience.com/wikibarbell/index.php?title=V1.0#Precision_of_Compressed_Values Precision of Compressed Values] for more details. Although this is written as "11." this section could be anywhere from 1 message long to hundreds if not 1000+ messages depending on the settings of the user.</blockquote>
+<blockquote>This is the compressed bulk data - this will be a snapshot of some or all of the DTs between ticks - see <a href="http://squatsandscience.com/wikibarbell/index.php?title=V1.0#Precision_of_Compressed_Values"> Precision of Compressed Values</a> for more details. Although this is written as "11." this section could be anywhere from 1 message long to hundreds if not 1000+ messages depending on the settings of the user.</blockquote>
 <h4>-6789</h4>
 <blockquote>This is a unique number sequence to signify that the "Compressed Bulk Data" transmission has completed</blockquote>
 <h4>Battery charge</h4>
@@ -658,7 +658,7 @@ Olympic Mode - <span style="color: #800080;">XX</span> can range from 0A (10) to
 <span style="color: #993300;">Interaction: </span><span style="color: #ff0000;">08</span> <span style="color: #800080;">XX</span> where <span style="color: #800080;">XX = is a value in HEX notation that can either change the precision of the compressed values or the compression ratio
 </span>
 
-<span style="color: #008000;">Explanation: <span style="color: #000000;">In order to compress the data coming from the OpenBarbell there are two compression schemes. The first is to send only a certain ratio of the collected data (as in one out of every 5 or one out of every 10 pieces of data collected) while the second is round the values to one decimal place and remove the trailing zero (as in "12237" rounds to "12240" and is sent over as "1224"... this reduces the overall size of the data being sent over). When setting the RATIO the value sent is put over 1 (as in the ratio becomes 1/XX). When setting the PRECISION there are only two settings - rounding or full precision. Sending <span style="color: #ff0000;">08</span> <span style="color: #993366;">FE</span> will allow the rounding of the sent values to 1 decimal place while sending <span style="color: #008000;"><span style="color: #000000;"><span style="color: #ff0000;">08</span> <span style="color: #993366;">FF</span></span></span> will force full precision values to be sent. See the section above entitled [[Precision of Compressed Values]] for more detail.
+<span style="color: #008000;">Explanation: <span style="color: #000000;">In order to compress the data coming from the OpenBarbell there are two compression schemes. The first is to send only a certain ratio of the collected data (as in one out of every 5 or one out of every 10 pieces of data collected) while the second is round the values to one decimal place and remove the trailing zero (as in "12237" rounds to "12240" and is sent over as "1224"... this reduces the overall size of the data being sent over). When setting the RATIO the value sent is put over 1 (as in the ratio becomes 1/XX). When setting the PRECISION there are only two settings - rounding or full precision. Sending <span style="color: #ff0000;">08</span> <span style="color: #993366;">FE</span> will allow the rounding of the sent values to 1 decimal place while sending <span style="color: #008000;"><span style="color: #000000;"><span style="color: #ff0000;">08</span> <span style="color: #993366;">FF</span></span></span> will force full precision values to be sent. See the section above entitled <a href="<a href="Precision of Compressed Values</a></a> for more detail.
 
 <span style="color: #ff6600;">Range: </span>
 
@@ -816,22 +816,22 @@ In version 1.08 the default for the slowest instantaneous velocity is ~0.01 m/s 
 <img src="http://squatsandscience.com/wp-content/uploads/2016/01/SlowestInstVelocityLower.jpg" height="498" width="732"> 
 
 <h5> Full Table </h5>
-For a full table of values to send to the device for a given velocity see [[SlowestInstVelocity Table]]
+For a full table of values to send to the device for a given velocity see <a href="<a href="SlowestInstVelocity Table</a></a>
 
 <h2> Setup At The Gym </h2>
-[[#toc|Back to Table of Contents]]
+
 
 <h2> Warranty </h2>
-[[#toc|Back to Table of Contents]]
+
 
 The Squats and Science OpenBarbell is unlike most consumer devices available for purchase. It was made by a couple engineers who were fed up with the lack of accessibility for advanced training tools and decided to solve the problem themselves. That meant making something that works quickly and at low cost. Although we would love to continue to support our devices as long as you own them, we will only be making these in small batches and therefore unable to replace parts, dedicate a service team or absorb the costs of return shipping. We will stand by our product up to 14 days after receipt of the device, after which you can contact us for further support inquiries.
 
 OpenBarbell, like the name suggests, is also totally open source and Arduino compatible. Normal warranties prevent users from hacking their devices, but we encourage it. We do not wish to preclude you from modifying your device and we hope you have the ingenuity to create functionality that the community can take advantage of. We cannot however fix issues that arise from the modification or alteration of OpenBarbell, and we are not liable for repairs for said issues.
 
-That being said, we do plan on helping our owners wherever we can. Any questions you have about your device can (or may already) be answered in the [http://squatsandscience.com/forums/forum/openbarbell-buildlog/owners/ OpenBarbell Owners Forum] . If the forum doesn’t help and you’re feeling frustrated you can also send an email to the dedicated account rep1support@squatsandscience.com. This service will never expire and as long as we have fingers (and money to pay for hosting) we will be replying to your forum posts.
+That being said, we do plan on helping our owners wherever we can. Any questions you have about your device can (or may already) be answered in the <a href="http://squatsandscience.com/forums/forum/openbarbell-buildlog/owners/"> OpenBarbell Owners Forum</a> . If the forum doesn’t help and you’re feeling frustrated you can also send an email to the dedicated account rep1support@squatsandscience.com. This service will never expire and as long as we have fingers (and money to pay for hosting) we will be replying to your forum posts.
 
 <h2> Issue List </h2>
-[[#toc|Back to Table of Contents]]
+
 
 This is an evolving known bug list that will likely increase over the next few weeks and month. We cannot find or fix every issue in our firmware and hardware before it's sent out, but we did our best to make sure they were all identified and the serious issues were addressed.
 <h3>Peak velocity does not give accurate readings above 2.0 m/s</h3>
@@ -873,7 +873,7 @@ This is an evolving known bug list that will likely increase over the next few w
 </ul>
 
 <h2> Limitations </h2>
-[[#toc|Back to Table of Contents]]
+
 
 <strong>Limitations:</strong>
 
@@ -904,7 +904,7 @@ OpenBarbell must be placed directly below where the bar will be moving in order 
 When our app is launched, it will transmit data in bulk to your device. Since OpenBarbell utilizes the very low power Bluetooth 4.0 LE, our transmission rates cause a delay in the speed at which you can complete reps. To circumvent this issue, we have a high speed mode that sends about 1/5th of the bulk data to your device along with all of the OpenBarbell measurements you see on the OLED screen. What this means is in this mode, your app will be able to do simple graphs and math on your data as well as display the same info on your OpenBarbell screen, but it will not be able to do some more complicated features by default. That's why we've implemented High Precision Mode, where you get every single reading the device captures but it takes anywhere from 1 to 4 seconds to send it all to your device. This mode allows us to do much higher peak velocity readings (see out 2.0 m/s cap above), as well as very high resolution graphing and other features. This will be an option on the app that will activate this mode in the future.
 
 <h2> BOM </h2>
-[[#toc|Back to Table of Contents]]
+
 {| class = "wikitable"													
 |	Item Number	||	Part Number	||	Description	||	Material	||	Vendor	||	Link	||	QTY.
 |-													
@@ -963,7 +963,7 @@ When our app is launched, it will transmit data in bulk to your device. Since Op
 
 
 <h2> FCC Notification </h2>
-[[#toc|Back to Table of Contents]]
+
 
 <h3>What is this section even for?</h3>
 This section is a heads up to you, the users, and for our friends over at the FCC. The FCC has a monumental task of monitoring and managing a common resource that we all need, the electromagnetic spectrum. In order to make sure that everyone plays nicely in this area, a series of tests and certifications are necessary to ensure that our device won't negatively impact any other device. Below is some information pertinent to those tests as well as some guidelines if unexpected interference occurs.
@@ -997,7 +997,7 @@ This equipment has been tested and found to comply with the limits for a class B
 In order to maintain compliance with FCC regulations, shielded cables must be used with this equipment. Operation with non-approved equipment or unshielded cables is likely to result in interference to radio and TV reception. The user is cautioned that changes and modifications made to the equipment without the approval of manufacturer could void the user's authority to operate this equipment.
 
 <h2> OpenBarbell V1.0 Specs </h2>
-[[#toc|Back to Table of Contents]]
+
 
 OpenBarbell is powered by a Nordic nRF51 series ultra low power SOC. This system is a combination of a 2.4 GHZ Bluetooth transceiver and a low power 32 bit ARM Cortex -M0 core. This package is mounted onto a board developed by RF Digital called the RFduino, which is Arduino compatible and FCC Module Certified for use in consumer electronics.
 
@@ -1006,6 +1006,6 @@ OpenBarbell is powered by a Nordic nRF51 series ultra low power SOC. This system
 MORE COMING SOON.
 
 <h2> What we can do with Velocity Data </h2>
-[[#toc|Back to Table of Contents]]
+
 
 We're working hard on this - Come back soon!
