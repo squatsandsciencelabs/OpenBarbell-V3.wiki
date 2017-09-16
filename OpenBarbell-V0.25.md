@@ -173,4 +173,4 @@ You will also need the following:
 	<li><span class="pl-k">long</span> ticLength = <span class="pl-c1">2950</span></li>
 </ol>
 </li>
-	<li>If you're here, you're pretty much set! Check back soon for updates on the open source phone app that's currently in development and what you can do to hack that as well. Please do us a solid and head to the forum and document your build. Others will be happy 
+	<li>If you're here, you're pretty much set! Check back soon for updates on the open source phone app that's currently in development and what you can do to hack that as well. Please do us a solid and head to the forum and document your build. Others will be happy and it will undoubtedly help them on their very own OpenBarbell build.
