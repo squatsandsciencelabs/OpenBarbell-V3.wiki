@@ -29,9 +29,9 @@ A: Turn on your OpenBarbell device and look for the unit number on the screen as
 <strong> Some of my reps are missing during my workout, how do I prevent this? </strong>
 
  Make sure that you keep your phone close to your OpenBarbell and keep the OpenBarbell app as the foreground app as much as possible. Note that if you multitask to another app that is very resource intensive, your phone’s operating system might close apps in the background like OpenBarbell, which will cause it to disconnect.
-
+</blockquote>
 <h3>DATA ENTRY</h3>
-
+<blockquote>
 <strong> How do I specify that the weight is in pounds? </strong>
 
  Tap on the ‘KGs’ next to your weight. It will then become ‘LBs.’ Tapping on ‘LBs’ again will revert it to ‘KGs.’
@@ -59,9 +59,9 @@ A: Turn on your OpenBarbell device and look for the unit number on the screen as
 <strong> How do I dismiss the keyboard on the iPhone? </strong>
 
  Scroll on the screen just like you would on the iMessages app!
-
+</blockquote>
 <h3>DATA</h3>
-
+<blockquote>
 <strong> What do you guys do with my data? </strong>
 
  We store our data on our servers so you can access them anywhere! We are also performing anonymous analysis on the data to help develop new features.
@@ -77,9 +77,9 @@ A: Turn on your OpenBarbell device and look for the unit number on the screen as
 <strong> What does ‘default metric’ do? </strong>
 
  Each time you add a set in Workout, it will use the default metric you have selected. So if you have ‘lbs’ selected, then new sets in Workout will use ‘LBs’ for the weight. You can change the metric manually for each set by tapping on the ‘KGs’ or ‘LBs’ next to your weight.
-
+</blockquote>
 <h3>ACCOUNT</h3>
-
+<blockquote>
 <strong> I keep getting logged out, what is going on? </strong>
 
  If you haven’t opened the app in weeks, the app will log you out. If this is a common occurrence, please contact us at contact@squatsandscience.com and we’ll look into it.
@@ -97,9 +97,9 @@ We're also working on a paid coaching platform to build data analysis tools for 
 <strong> Can somebody else log into their OpenBarbell account on my phone? </strong>
 
  Sure! Just log out of your account first, then have them sign into theirs.
-
+</blockquote>
 <h3>GENERAL</h3>
-
+<blockquote>
 <strong> What does the ‘Open’ in ‘OpenBarbell’ mean? </strong>
 
  Open stands for open source! Both the hardware and app are open source 
@@ -112,4 +112,3 @@ We're also working on a paid coaching platform to build data analysis tools for 
 
  Feel free to contact us at contact@squatsandscience.com with any feedback! If you’re a developer, the app is open source and we welcome contributors. Check out the codebase at https://github.com/squatsandsciencelabs/OpenBarbellApp.
 </blockquote>
-
