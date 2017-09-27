@@ -9,6 +9,7 @@
 <ul>
 <li><a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/Getting-Started-With-Your-OpenBarbell-V3">Getting Started</a></li>
 <li><a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V3-FAQ">FAQ</a></li>
+<li><a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/App-FAQ">App FAQ</li>
 <li><a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V3-Servicing-and-Repair">Servicing and Repair</a></li>
 <li><a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V3-Technical-Information-and-Warranty">Technical Information and Warranty</a></li>
 </ul>
