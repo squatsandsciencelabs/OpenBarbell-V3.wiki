@@ -7,9 +7,9 @@
 <h2> What does OpenBarbell V3 Do? </h2>
 
 
-OpenBarbell V3 is a low barrier-to-entry Velocity Based Training device. It enables lifters to track the velocity of barbell (or otherwise) exercises to they can do velocity based autoregulation training. This data has been used for decades by high level athletes and has yet to trickle down to the average lifter because of a perceived lack in demand. We disagree with that perspective and are dedicated to supplying athletes in strength sports with the same level of technology that athletes in other sports enjoy.
+OpenBarbell V3 is a low barrier-to-entry Velocity Based Training device. It enables lifters to track the velocity of barbell (or otherwise) exercises so they can do velocity based autoregulation training. This data has been used for decades by high level athletes and has yet to trickle down to the average lifter because of a perceived lack in demand. We disagree with that perspective and are dedicated to supplying all athletes with the tools that are used at the highest levels of sport.
 
-Each Rev 2 device measures average velocity that has been validated against the best technology in velocity tracking. It also has the ability to display peak velocity, which has been greatly improved in comparison to OpenBarbell V1 and other tether-based velocity measurement systems. It also measures the duration of each lift in seconds, the total range of motion of each lift, and the spot at which you achieve your peak velocity (in %), time between sets, and with the new OpenBarbell App, the potential for much more. With successive firmware and software updates, OpenBarbell will earn more and more features that we will include in this live document.
+Each Rev 3 device measures average velocity that has been validated against the best technology in velocity tracking. It also has the ability to display peak velocity, which has been greatly improved in comparison to OpenBarbell V1 and other tether-based velocity measurement systems. It also measures the duration of each lift in seconds, the total range of motion of each lift, and the spot at which you achieve your peak velocity (in %), time between sets, and with the new OpenBarbell App, the potential for much more. With successive firmware and software updates, OpenBarbell will earn more and more features that we will include in this live document.
 
 <h2> Frequently Asked Questions </h2>
 
@@ -18,15 +18,15 @@ Each Rev 2 device measures average velocity that has been validated against the 
 
 <strong>How much does OpenBarbell V3 cost?</strong>
 
-We are trying our best to keep the price low enough to allow the amateur lifter to enjoy the benefits of Velocity Based Training. At the same time, we're balancing unit costs and the amount of time spent on our part designing and assembling small batches of these units. That being said, we are offering OpenBarbell V3 for sale at $249, plus $9.99 for our new Roller Hook (our velcro strap is included). Overall, an order of magnitude less expensive than comparable devices.
+We are trying our best to keep the price low enough to allow the amateur lifter to enjoy the benefits of Velocity Based Training. At the same time, we're balancing unit costs and the amount of time spent on our part designing and assembling small batches of these units. That being said, we are offering OpenBarbell V3 for sale at $249, plus $9.99 for our new Roller Hook (our velcro strap is included). Overall, an order of magnitude less expensive than comparable devices. As of 9/28/17 OpenBarbell V3 is sold out.
 
 <strong>When will OpenBarbell V3 be released?</strong>
 
-OpenBarbell V3 was released for pre-order on our webstore in August 2016. They sold out in under two weeks, raising over $70,000 for the manufacture of the devices and future VBT tool development. A small number of OBV3's will be made available on RogueFitness.com mid-October, with more to follow.
+OpenBarbell V3 was released for pre-order on our webstore in August 2016. They sold out in under two weeks, raising over $70,000 for the manufacture of the devices and future VBT tool development. A small number of OBV3's will be made available in the fall.
 
 <strong>Does my device have a warranty?</strong>
 
-The Squats and Science OpenBarbell V3 is unlike most consumer devices available for purchase. It was made by a couple engineers who were fed up with the lack of accessibility for advanced training tools and decided to solve the problem themselves. That meant making something that works quickly and at low cost. Although we would love to continue to support our devices as long as you own them, we will only be making these in small batches and therefore unable to replace parts, dedicate a service team or absorb the costs of return shipping. We will however support each and every device when it arrives on your doorstep, and if there are any issues you can ship it back to us to be repaired or we will give you a full refund.
+The Squats and Science OpenBarbell V3 is unlike most consumer devices available for purchase. It was made by a couple engineers who were fed up with the lack of accessibility for advanced training tools and decided to solve the problem themselves. That meant making something that works quickly and at low cost. Although we would love to continue to support our devices as long as you own them, we will only be making these in small batches and therefore unable to replace parts, dedicate a service team or absorb the costs of return shipping forever. We will however support each and every device when it arrives on your doorstep, and if there are any issues you can ship it back to us to be repaired or we will give you a full refund.
 
 OpenBarbell V3, like the name suggests, is also open source and Arduino compatible. Normal warranties prevent users from hacking their devices, but we encourage it. We do not wish to preclude you from modifying your device and we hope you have the ingenuity to create functionality that the community can take advantage of. We cannot guarantee your hacks will not break OpenBarbell, but if we find upon repair that issues arose via hackery we will have limited ability to repair your device free of charge.
 
@@ -36,13 +36,19 @@ Very simply, OpenBarbell V3 measures the position and velocity of an object in o
 
 <strong>How do you use OpenBarbell V3?</strong>
 
-Coming soon!
+OpenBarbell V3 sits on the ground or otherwise below a heavy object you're moving through space. The magnets on the bottom of each device are spaced to perfectly sit on the center of a small plate, and can be weighted down by fractionals as small as a half kilo. 
+
+The first step in using OpenBarbell is turning it on. Once on, place the OpenBarbell on the ground <i>directly under the bar</i> so the math can correctly calculate the measured metrics (OpenBarbell assumes zero non-linear movement).
+
+Next, attach OpenBarbell to the object you're lifting with. You can use our velcro strap or our magnetic Roller Hook. If you use the velcro strap, make sure you don't keep the strap super tight because the string will rotate around a barbell if it spins. If you're using the Roller Hook, spinning is not a problem as it'll stay at the bottom of the bar. We don't recommend you use the Roller Hook during deadlifts as the vibrations can cause the magnet to de-attach.
+
+Once attached, you can either start lifting and read the metrics off of the on-device screen, or you can download and connect to our OpenBarbell app via Bluetooth (highly recommended!).
 
 <h3>Technical Questions</h3>
 
 <strong>I'm getting funky battery readings, is that alright?</strong>
 
-OpenBarbell V3 is made primarily by two engineers. In order to get these devices out in a reasonable amount of time, we decided against doing in-house battery conditioning. What that means is your OpenBarbell needs to learn its battery over the course of the first few charge and discharge cycles. We highly recommend you charge it until full as soon as you get it, and let it discharge until 2-3% without letting it die. You'll notice it has much more consistent battery readings, and will appear to last much longer.
+OpenBarbell V3 is made primarily by two engineers. We decided against doing in-house battery conditioning because the time and effort involved in getting a small number of battery fuel gauge chips pre-loaded with custom battery profiles wasn't realistic. What that means is your OpenBarbell needs to learn its battery over the course of the first few charge and discharge cycles. We highly recommend you charge it until full as soon as you get it, and let it discharge until 2-3% without letting it die. You'll notice it has much more consistent battery readings, and will appear to last much longer.
 
 <strong>What are OpenBarbell V3s dimensions?</strong>
 
@@ -76,7 +82,7 @@ A little bit of math later and we've calculated that the tiniest lifter in the W
 
 There are two metrics that are important when talking about the quality of data you get from OpenBarbell. Those are accuracy, and precision. Accuracy is how close our readings are to real-world velocities, which we discern from lab grade velocity measurement devices. Although accuracy is very important, we often get the argument that precision is even more valuable. A precise device would produce readings that are always consistent with each other, allowing you to compare lifts to those done in the past and future, which is vital for autoregulation.
 
-OpenBarbell V3 is both very precise and incredibly accurate. We have preliminary results from measurements made against the Tendo device, OptoTrak optical position sensing device, precision micrometers and super-high accuracy industrial encoders. Our readings show that we have the capability to reproduce real-world velocities very consistently, with R-values above 0.999 and accuracy hovering around 98-99%. Don't take our word for it. Dr. Mike Zourdos at Florida Atlantic University is currently conducting a validation study on the device with the results to be published later this year, or early next year. We will also publish official results of our own test soon as well.
+OpenBarbell V3 is both very precise and incredibly accurate. We have preliminary results from measurements made against the Tendo device, OptoTrak optical position sensing device, precision micrometers and super-high accuracy industrial encoders. Our readings show that we have the capability to reproduce real-world velocities very consistently, with R-values above 0.999 and accuracy hovering around 98-99%. Don't take our word for it. Dr. Mike Zourdos at Florida Atlantic University has published a validation study which can be found on Google Scholar. We will also publish official results of our own test soon as well.
 
 <strong>How long does OpenBarbell V3 last on a charge?</strong>
 
@@ -94,7 +100,7 @@ OpenBarbell V3 adds up to 1/3 lb to the bar. That is when pulling hard at close 
 
 <strong>How does my device work?</strong>
 
-Coming soon!
+OpenBarbell V3 uses a custom built transmissive optical encoder pair with a custom built draw-string retraction mechanism. This allows us to reduce costs and make OpenBarbell work more like a weight traning product and less like an industrial linear position transducer.
 
 <strong>My device is acting weird while plugged in. Is it broken?</strong>
 
@@ -104,32 +110,25 @@ We understand this may be inconvenient, but we've designed it to charge fast and
 
 <h3>Servicing and Repair</h3>
 
-<strong>EDIT What happens if a part breaks or malfunctions?</strong>
+<strong>What happens if a part breaks or malfunctions?</strong>
 
 If your item breaks or is in need of a specific part, you have a couple of choices. OpenBarbell is totally open from head to toe so from day one you have the ability to modify, improve, or fix your own device. Search the forum or write a post and we will instruct you on the best course of action. If it turns out we have the ability to supply a spare part or can fix it ourselves, you can send the unit to us and we will fix it at no cost (but we cannot cover the shipping). Since the device is also totally open source, we hope others who may be more technically inclined can pitch in to help others in case of VBT emergencies.
 
-<strong>EDIT What happens if my string breaks?</strong>
+<strong>What happens if my string breaks?</strong>
 
-OpenBarbell is made with a very durable half millimeter Kevlar string. It has been tested for almost a year in these devices with very little signs of wear. That being said, we know somebody out there will put the string through the gauntlet so we installed a few fallback solutions.
-
-A common area of wear for the string is at the top where it rubs on the bar. If you see it getting precariously thin, you can cut it off and tie the bar clip lower. There are a few extra turns of string on the spool, so you can unfurl a turn or so and you won't lose any string travel. There will be a tutorial for this soon!
-
-If you need to restring the device, the entire center assembly comes off and you'll have access to the spool. A tutorial will be available for this as well.
+OpenBarbell uses a very strong 49 strand stainless steel tether. If your string breaks we suggest you stop towing your car with it. In all seriousness, this is a repair that we should do in our shop and you're welcome to send it in if you're under our warranty conditions.
 
 <strong>Are my magnets supposed to spin in place?</strong>
 
-Don't worry, nothing is wrong with your unit. In our effort to allow easy disassembly, we used screws at the bottom that do not have nylon locking nuts. They'll stay put, but over time they will move around by a fraction of a turn. This doesn't impact the units ability to maintain its magnetic attachment to a ferrous base object. We encourage owners NOT to tighten these bolts, as you can over-tighten them and cause the top part to break.
+This is less applicable to OpenBarbell versions beyond V1.
 
-<strong>EDIT How resilient is OpenBarbell V3?</strong>
+<strong>How resilient is OpenBarbell V3?</strong>
 
-We hope you've noticed how sturdy OpenBarbell feels, but we hope you also know that this device is hand made by the Squats & Science team and isn't your ordinary consumer device. It was built to be kept in your gym bag and will last as long as you keep good care of it. Think of OpenBarbell as a fine hand made sports car.  It's beautiful, high performance and rock solid but you probably shouldn't go off-roading with it.
+We improved OpenBarbell through three versions, each time removing common sources of malfunction. That being said, there are few electronics devices that can withstand a beating in a weight room. Please treat your OpenBarbell as you would your iPhone, your fancy beats headphones or your Walkman music player. 
 
-<strong>EDIT Why is my spindle wobbly, and is that OK?</strong>
+<strong>Why is my spindle wobbly, and is that OK?</strong>
 
-We evaluated several manufacturing techniques for OpenBarbell. The laser cutter turned out to be our best bet for a high accuracy low cost device. The problem with laser cutters is the optics create a conical beam for cutting, not the super straight laser beam people imagine.
-
-Laser beam cutting edge.
-This causes the edge of some parts to be a little crooked, and moving parts to be a little wobbly. We evaluated this fact when deciding to use laser cutting for our manufacturing and it doesn't effect the accuracy or consistency of our device in any way. For more information about how our device works, see the "How does the device work" question.
+This is less applicable to OpenBarbell versions beyond V1.
 
 <h3>Hacking your device</h3>
 
@@ -198,23 +197,23 @@ One OpenBarbell V3
 
 <h2> Getting Started </h2>
 
-<h3>EDIT Whats in the box...</h3>
+<h3>Whats in the box...</h3>
 1. One official Squats &amp; Science OpenBarbell V3 unit
 
 <img src="http://squatsandscience.com/wp-content/uploads/2015/07/OpenBarbell_V1_Announce_dark.png" height="169" width="300"> 
 
 <img src="" height="" width="X"> 
 
-2. One MicroUSB cable for charging ONLY (you can pair it with your cellphone charger)
+2. One MicroUSB cable for charging ONLY (you can pair it with your cellphone wall charger)
 
 <img src="http://squatsandscience.com/wp-content/uploads/2016/03/20160303_112948.jpg" height="169" width="300"> 
 
 
-3. A thank you letter from us, including the unit number of your specific device.
+3. A thank you/instruction letter from us.
 
 <img src="http://squatsandscience.com/wp-content/uploads/2016/03/20160303_113506.jpg" height="169" width="300"> 
 
-4. One lanyard for mounting onto the bar
+4. One velcro strap for mounting onto the bar
 
 <img src="http://squatsandscience.com/wp-content/uploads/2016/03/20160303_112929.jpg" height="169" width="300"> 
 
