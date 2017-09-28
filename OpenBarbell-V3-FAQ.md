@@ -3,7 +3,7 @@
 <h1> OpenBarbell V3 </h1><a name="OpenBarbell V3"></a>
 <p style="text-align: center;"><img src="https://camo.githubusercontent.com/bff307ca0b0314d9488b020640fb320d578a2424/687474703a2f2f737175617473616e64736369656e63652e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30352f5472616e73706172656e63795f64697468657265642e706e67" width="800"></p>
 
-<h2> This is the V3 Hardware FAQ, if you are looking for the app FAQ, you can reach it <a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/App-FAQ"></a> </h2>
+<h4> This is the V3 Hardware FAQ, if you are looking for the app FAQ you can reach it <a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/App-FAQ">Here</a> </h4>
 <h2> What does OpenBarbell V3 Do? </h2>
 
 
