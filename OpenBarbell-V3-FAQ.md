@@ -3,7 +3,7 @@
 <h1> OpenBarbell V3 </h1><a name="OpenBarbell V3"></a>
 <p style="text-align: center;"><img src="https://camo.githubusercontent.com/bff307ca0b0314d9488b020640fb320d578a2424/687474703a2f2f737175617473616e64736369656e63652e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30352f5472616e73706172656e63795f64697468657265642e706e67" width="800"></p>
 
-<h1> Under Construction </h1>
+<h2> This is the V3 Hardware FAQ, if you are looking for the app FAQ, you can reach it <a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/App-FAQ"></a> </h2>
 <h2> What does OpenBarbell V3 Do? </h2>
 
 
@@ -15,7 +15,7 @@ Each Rev 2 device measures average velocity that has been validated against the 
 
 
 <h3>Basic Info</h3>
-<blockquote>
+
 <strong>How much does OpenBarbell V3 cost?</strong>
 
 We are trying our best to keep the price low enough to allow the amateur lifter to enjoy the benefits of Velocity Based Training. At the same time, we're balancing unit costs and the amount of time spent on our part designing and assembling small batches of these units. That being said, we are offering OpenBarbell V3 for sale at $249, plus $9.99 for our new Roller Hook (our velcro strap is included). Overall, an order of magnitude less expensive than comparable devices.
@@ -37,9 +37,9 @@ Very simply, OpenBarbell V3 measures the position and velocity of an object in o
 <strong>How do you use OpenBarbell V3?</strong>
 
 Coming soon!
-</blockquote>
+
 <h3>Technical Questions</h3>
-<blockquote>
+
 <strong>I'm getting funky battery readings, is that alright?</strong>
 
 OpenBarbell V3 is made primarily by two engineers. In order to get these devices out in a reasonable amount of time, we decided against doing in-house battery conditioning. What that means is your OpenBarbell needs to learn its battery over the course of the first few charge and discharge cycles. We highly recommend you charge it until full as soon as you get it, and let it discharge until 2-3% without letting it die. You'll notice it has much more consistent battery readings, and will appear to last much longer.
@@ -103,7 +103,7 @@ It's perfectly fine! OpenBarbell is chock full of peripherals so we needed to us
 We understand this may be inconvenient, but we've designed it to charge fast and last long, so hopefully it won't be so bad!
 
 <h3>Servicing and Repair</h3>
-<blockquote>
+
 <strong>EDIT What happens if a part breaks or malfunctions?</strong>
 
 If your item breaks or is in need of a specific part, you have a couple of choices. OpenBarbell is totally open from head to toe so from day one you have the ability to modify, improve, or fix your own device. Search the forum or write a post and we will instruct you on the best course of action. If it turns out we have the ability to supply a spare part or can fix it ourselves, you can send the unit to us and we will fix it at no cost (but we cannot cover the shipping). Since the device is also totally open source, we hope others who may be more technically inclined can pitch in to help others in case of VBT emergencies.
@@ -130,9 +130,9 @@ We evaluated several manufacturing techniques for OpenBarbell. The laser cutter 
 
 Laser beam cutting edge.
 This causes the edge of some parts to be a little crooked, and moving parts to be a little wobbly. We evaluated this fact when deciding to use laser cutting for our manufacturing and it doesn't effect the accuracy or consistency of our device in any way. For more information about how our device works, see the "How does the device work" question.
-</blockquote>
+
 <h3>Hacking your device</h3>
-<blockquote>
+
 <strong>EDIT How do I hack my device?</strong>
 
 <nowiki>** DISCLAIMER: WE DO NOT RECOMMEND YOU TAKE APART YOUR DEVICE **</nowiki>
@@ -194,7 +194,7 @@ One OpenBarbell V3
 </ol>
 <li>Upload code!</li>
 </ol>
-</blockquote>
+
 
 <h2> Getting Started </h2>
 
@@ -440,21 +440,21 @@ By default the device will transmit limited information to a paired phone at the
 
 The following is a breakdown of how the data is transmitted to the phone in the order that the phone receives it
 <h4>-1234</h4>
-<blockquote>This is a unique number sequence that will signify to the app (and to the person looking at the data) that the rep has begun. Data transmission is then held until the rep is complete.</blockquote>
+This is a unique number sequence that will signify to the app (and to the person looking at the data) that the rep has begun. Data transmission is then held until the rep is complete.
 <h4>Rep #</h4>
-<blockquote>Once the rep is complete there will be a string of data coming to the phone. The first piece of data coming is the "Rep #" - this number corresponds to the "Rep #" displayed on the unit.</blockquote>
+Once the rep is complete there will be a string of data coming to the phone. The first piece of data coming is the "Rep #" - this number corresponds to the "Rep #" displayed on the unit.
 <h4>Avg Velocity</h4>
-<blockquote>This is the average velocity during the rep as calculated on the device.</blockquote>
+This is the average velocity during the rep as calculated on the device.
 <h4>ROM (Range of Motion)</h4>
-<blockquote>This is the distance traveled, in mm, through the rep</blockquote>
+This is the distance traveled, in mm, through the rep
 <h4>Peak Velocity</h4>
-<blockquote>This is the peak instantaneous velocity during the rep as calculated on the device.</blockquote>
+This is the peak instantaneous velocity during the rep as calculated on the device.
 <h4>Peak Velocity Location</h4>
-<blockquote>This is the location, expressed as a percentage, at which the peak velocity occurred. For example, if the peak velocity location was "63%" with a ROM of "1000 mm" then the peak velocity location occurred at 63% of 1000 mm or 630 mm into the rep.</blockquote>
+This is the location, expressed as a percentage, at which the peak velocity occurred. For example, if the peak velocity location was "63%" with a ROM of "1000 mm" then the peak velocity location occurred at 63% of 1000 mm or 630 mm into the rep.
 <h4>-9999 (Start compression data)</h4>
-<blockquote>This is a unique number sequence to signify that the "Compression Data" transmission will now begin</blockquote>
+This is a unique number sequence to signify that the "Compression Data" transmission will now begin
 <h4># of ticks counted</h4>
-<blockquote>As discussed above, by default, only a sample of the total lift will be sent over to the phone to conserve transmission time and battery life. The "# of ticks counted" corresponds to the frequency at which we log the data to be sent.
+As discussed above, by default, only a sample of the total lift will be sent over to the phone to conserve transmission time and battery life. The "# of ticks counted" corresponds to the frequency at which we log the data to be sent.
 
 For example, if this said "5" then that would mean every 5th tick of the encoder we would save the value - as in...
 
@@ -462,10 +462,10 @@ For example, if this said "5" then that would mean every 5th tick of the encoder
 
 Then when the values are sent over they are sent in order that they were saved. So for the above example of "5 ticks" the string of compressed data would be .... Tick #5, Tick #10, Tick #15, Tick #20, Tick #25, etc...
 
-In order to the get the compression ratio, divide one by the "# of ticks counted". So, continuing with our above example of 5, the compression ratio would be 1/"# of ticks counted" or 1/5 ticks would be counted or a net result in 20% of the available data being sent.</blockquote>
+In order to the get the compression ratio, divide one by the "# of ticks counted". So, continuing with our above example of 5, the compression ratio would be 1/"# of ticks counted" or 1/5 ticks would be counted or a net result in 20% of the available data being sent.
 
 <h4>Precision of Compressed Values</h4>
-<blockquote>Another way we compress the data being sent is to utilize all the available size in the data types being sent to the device.
+Another way we compress the data being sent is to utilize all the available size in the data types being sent to the device.
 
 For example,  say we wanted to send two DTs worth of information to the device. DT1 has a value of "100 ms" while DT2 has a value of "140 ms". We could send the first DT, DT1, followed by the second DT, DT2 - that would look something like this...
 <p style="text-align: center;"><strong><span style="color: #99cc00;">***START TRANSMISSION***</span></strong></p>
@@ -533,15 +533,15 @@ So, for one final example - if we want to send the following values... 1963, 193
 <p style="text-align: center;"><strong><span style="color: #ffcc00;">MESSAGE 4 : <span style="color: #ff6600;">00739173</span></span></strong></p>
 <p style="text-align: center;"><strong><span style="color: #ffcc00;">MESSAGE 5 : <span style="color: #ff6600;">9381.1912</span></span></strong></p>
 <p style="text-align: center;"><strong><span style="color: #99cc00;">***END TRANSMISSION***</span></strong></p>
-</blockquote>
+
 <h4>-<span class="match">9876</span></h4>
-<blockquote>This is a unique number sequence to signify that the "Compressed Bulk Data" transmission will now begin</blockquote>
+This is a unique number sequence to signify that the "Compressed Bulk Data" transmission will now begin
 <h4>**"COMPRESSED" BULK DATA**</h4>
-<blockquote>This is the compressed bulk data - this will be a snapshot of some or all of the DTs between ticks - see <a href="http://squatsandscience.com/wikibarbell/index.php?title=V1.0#Precision_of_Compressed_Values"> Precision of Compressed Values </a> for more details. Although this is written as "11." this section could be anywhere from 1 message long to hundreds if not 1000+ messages depending on the settings of the user.</blockquote>
+This is the compressed bulk data - this will be a snapshot of some or all of the DTs between ticks - see <a href="http://squatsandscience.com/wikibarbell/index.php?title=V1.0#Precision_of_Compressed_Values"> Precision of Compressed Values </a> for more details. Although this is written as "11." this section could be anywhere from 1 message long to hundreds if not 1000+ messages depending on the settings of the user.
 <h4>-6789</h4>
-<blockquote>This is a unique number sequence to signify that the "Compressed Bulk Data" transmission has completed</blockquote>
+This is a unique number sequence to signify that the "Compressed Bulk Data" transmission has completed
 <h4>Battery charge</h4>
-<blockquote>This will send the battery charge of the device to the phone to keep tabs on the device.</blockquote>
+This will send the battery charge of the device to the phone to keep tabs on the device.
 
 <hr />
 
@@ -586,9 +586,9 @@ So, for one final example - if we want to send the following values... 1963, 193
 <span style="color: #008000;">Explanation: </span>Use this function to switch between Power Mode and Olympic Mode. In order to switch between the two modes the full range of 00 to FF is divided into two sections.
 
 <span style="color: #993300;"><span style="color: #ff6600;">Range:</span></span>
-<blockquote>Power Mode - <span style="color: #800080;">XX</span> can range from 00 (0) to 09 (9)
+Power Mode - <span style="color: #800080;">XX</span> can range from 00 (0) to 09 (9)
 
-Olympic Mode - <span style="color: #800080;">XX</span> can range from 0A (10) to FF (255)</blockquote>
+Olympic Mode - <span style="color: #800080;">XX</span> can range from 0A (10) to FF (255)
 <span style="color: #ff00ff;">Default Value:</span> n/a
 
 <span style="color: #0000ff;">Example Transmissions: </span>
@@ -730,7 +730,7 @@ Olympic Mode - <span style="color: #800080;">XX</span> can range from 0A (10) to
 <span style="color: #993300;">Interaction: </span><span style="color: #ff0000;">40</span> <span style="color: #800080;">XX</span>
 
 <span style="color: #008000;">Explanation: <span style="color: #000000;">Regardless of the value of XX, this will initiate a status check that can be called at any time to check several important values including a verification of set values from some of the other commands from the phone to the OpenBarbell. The readout from this status check should read as follows:</span></span>
-<blockquote>
+
 <ol>
 	<li>Ratio of Values Sent</li>
 	<li>Precision of Values Sent</li>
@@ -741,7 +741,7 @@ Olympic Mode - <span style="color: #800080;">XX</span> can range from 0A (10) to
 	<li>Battery Charge</li>
 	<li>Unit Number</li>
 </ol>
-</blockquote>
+
 <span style="color: #ff6600;">Range: </span><span style="color: #800080;">XX</span> can range from 00 to FF
 
 <span style="color: #ff00ff;">Default Value:</span> n/a
