@@ -142,7 +142,7 @@ This is the point of your lift where your peak velocity was recorded. So if it's
 
 ## SECTION 4: UNDERSTANDING BULK DATA
 
-See the following description on the wiki. Note that while the formats described in the wiki are for V1, the way bulk data works is still accurate for V3s. https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V3-FAQ#edit-for-new-protocol-bluetooth-communication
+See [this description](https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V3-FAQ#edit-for-new-protocol-bluetooth-communication) on the wiki. Note that while the formats described in the wiki are for V1, the way bulk data works is still accurate for V3s.
 
 ### Special Note: Bulk Data Mode
 The hardware has the ability to turn on higher precision for the bulk data. The app currently does not enable this as it would severely impact how long the OpenBarbell device took to calculate and send that data to the phone. The option might be made available in the near future.
