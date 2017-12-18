@@ -63,7 +63,7 @@ This is the data that the OpenBarbell device sends directly to the app. It's bas
 
 Note that each OpenBarbell version (v1, v2, v3) has different formats to its numbers. The numbers are all stored as Strings (if this is not the case, please inform the team). The app uses the very first flag to determine which OpenBarbell version is being used.
 
-See the following description on the wiki. Note that while the formats described in the wiki are for V1, the way the data works is still accurate for V3s. https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V3-FAQ#edit-for-new-protocol-bluetooth-communication
+See the [following description](https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V3-FAQ#edit-for-new-protocol-bluetooth-communication) on the wiki. Note that while the formats described in the wiki are for V1, the way the data works is still accurate for V3s.
 
 ### OBV1 Data Format
 * -1234 (Start Message)
