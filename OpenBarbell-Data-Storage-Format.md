@@ -55,7 +55,7 @@ There may be times where a set follows none of these rules. These are bugs, some
 | **deviceName** _(newer app releases)_ | Looks like **'OB 3215'**. Describes which OpenBarbell was used to collect that data. Interesting as it's possible (unlikely) people use multiple OpenBarbells even for the same set. Should never be null. Note that all V1s are from 1000-1999, all V2s are from 2000-2999, and all V3s are from 3000-3999.
 | **deviceIdentifier** _(newer app releases)_ | A string describing the hardware's MAC address. Should never be null. |
 | **time** _(newer app releases)_ | It is a string that is formatted based on the local phone/hardware and used to calculate the set's start and end time. [Special Note: Start Time Oddities](#special-note-start-time-oddities) |
-| **data** | An array of OpenBarbell data. Should not be null unless it's a bug. See [Section 3: OpenBarbell Data Format ](#Section-3-OpenBarbell-Data-Format )|
+| **data** | An array of OpenBarbell data. Should not be null unless it's a bug. See [Section 3: OpenBarbell Data Format ](#section-3-openbarbell-data-format )|
 
 ## SECTION 3: OPENBARBELL RAW DATA FORMAT
 
