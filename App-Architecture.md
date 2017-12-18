@@ -9,3 +9,13 @@ OpenBarbell is a React Native application with Redux architecture, npm package m
 
 ## Folder Structure
 
+### Root
+
+| Folder | Description|
+| --- | --- |
+| __tests__/ | Jest tests |
+| android/ | Android native code. Custom code is mostly BlueTooth |
+| app/ | React Native and Redux code |
+| ios/ | iOS native code. Custom code is mostly BlueTooth |
+
+## Application Start
