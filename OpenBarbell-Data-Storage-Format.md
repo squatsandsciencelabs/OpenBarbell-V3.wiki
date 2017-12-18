@@ -25,10 +25,10 @@ Note that because of changes across versions of the app, certain parts of the fo
 | **reps** | An array of reps. See Section 2: Rep Data Format. Should not be null unless it's a bug. See [Special Note: Other Format Oddities](#special-note-other-format-oddities) |
 
 ### Special Note: Start Time Oddities
-* Start time and end time was previously calculated as a single date via startTime and endTime. However, this proved inaccurate for calculating rest times if a rep was removed (it wouldn't change) and didn't account for sets with no reps (a feature we decided to allow later on). True start and end time is therefore calculated based on this priority order.
-* If there are reps, use the first valid not-removed rep's time property as the start time and the last valid not-removed rep's time property as the end time.
-* If there are none of the above, then use initialStartTime as the start time and nothing as the end time.
-* If that doesn't exist, then use startTime and endTime as the start and end time respectively.
+* Start time and end time was previously calculated as a single date via **startTime** and **endTime**. However, this proved inaccurate for calculating rest times if a rep was removed (it wouldn't change) and didn't account for sets with no reps (a feature we decided to allow later on). True start and end time is therefore calculated based on this priority order.
+* If there are reps, use the first valid not-removed rep's **time** property as the start time and the last valid not-removed rep's **time** property as the end time.
+* If there are none of the above, then use **initialStartTime** as the start time and nothing as the end time.
+* If that doesn't exist, then use **startTime** and **endTime** as the start and end time respectively.
 * Furthermore, all time formats use the basic JavaScript Date. It is therefore formatted based on whatever the local device specifies it should be and is NOT consistent across every single set. The app parses the string back into a Date as needed.
 
 ### Special Note: Removed Oddities
