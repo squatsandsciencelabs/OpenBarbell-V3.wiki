@@ -6,9 +6,9 @@ Note that because of changes across versions of the app, certain parts of the fo
 
 | **FIELD NAME** | **DESCRIPTION** |
 | -------------- | --------------- |
-| **_id** _(MongoDB)_ | The unique identifier for the set, used by the database. This does not show up in the Redux store of the app |
+| **_id** _(MongoDB specific)_ | The unique identifier for the set, used by the database. This does not show up in the Redux store of the app |
 | **setID** | The unique identifier for the set |
-| **userID** _(MongoDB)_ | The unique identifier for the user. This does not show up in the Redux store of the app |
+| **userID** _(MongoDB specific)_ | The unique identifier for the user. This does not show up in the Redux store of the app |
 | **workoutID** | The unique identifier for the workout (collection of sets) |
 | **exercise** | The name of the exercise, null if never entered, possibly empty string |
 | **setNumber** | The position of the set in the workout itself, not really used for anything. This is NOT the set number displayed in the app, that is calculated on the fly |
