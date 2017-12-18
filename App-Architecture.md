@@ -1,6 +1,8 @@
 ## General Information
 
-OpenBarbell is a React Native application with Redux architecture, npm package manager, and Jest unit tests. Redux is a unidirectional architecture that utilizes a single store that contains the entire application state. VSCode is recommended for the IDE and Reactotron for debugging. Resources are linked below.
+OpenBarbell is a React Native application with Redux architecture, npm package manager, and Jest unit tests. Redux is a unidirectional architecture that utilizes a single store that contains the entire application state. VSCode is recommended for the IDE and Reactotron for debugging.
+
+Resources are linked below.
 * [React Native](https://facebook.github.io/react-native/)
 * [React Native Github](https://github.com/facebook/react-native)
 * [Redux](https://redux.js.org/)
