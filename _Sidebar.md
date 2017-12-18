@@ -7,7 +7,8 @@
 </ul>
 <h2>App</h2>
 <ul>
-<li><a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/App-FAQ">App FAQ</li>
+<li><a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/App-FAQ">App FAQ</a></li>
+<li><a href="https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/Data-Format">Data Format</a></li>
 </ul>
 <h2>OpenBarbell V3</h2>
 <ul>
