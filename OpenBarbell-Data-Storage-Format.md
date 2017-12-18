@@ -22,7 +22,7 @@ Note that because of changes across versions of the app, certain parts of the fo
 | **removed** _(to be deprecated)_ | A boolean that indicates that the set is removed. While it's still being sent, this is no longer used by the app and is not a valid way to see if a set is removed. See Special Note: Removed Oddities |
 | **videoFileURL** _(newer app releases)_ | The local URL of the video located on the user's device. We do not have access to the video. This can be null or a string. |
 | **videoType** _(newer app releases)_ | **Null** or **'commentary'** or **'lift'**. Lift describes a video recorded for the working set. Commentary describes a video recorded after the set was already done. |
-| **reps** | An array of reps. See Section 2: Rep Data Format. Should not be null unless it's a bug. See [Special Note: Other Format Oddities](special-note-start-time-oddities) |
+| **reps** | An array of reps. See Section 2: Rep Data Format. Should not be null unless it's a bug. See [Special Note: Other Format Oddities](#special-note-start-time-oddities) |
 
 ### Special Note: Start Time Oddities
 * Start time and end time was previously calculated as a single date via startTime and endTime. However, this proved inaccurate for calculating rest times if a rep was removed (it wouldn't change) and didn't account for sets with no reps (a feature we decided to allow later on). True start and end time is therefore calculated based on this priority order.
