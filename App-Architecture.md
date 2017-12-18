@@ -50,4 +50,18 @@ OpenBarbell is a React Native application with Redux architecture, npm package m
 | app/shared_features/ | Features that are reused in different areas of the app, specifically by feature in the app/features folder. An example is the set_card, which is used in both Workout and History
 | app/utility/ | Contains utility functions, for example Permissions or Data Transforms. |
 
+### app/redux/
+| Folder | Description|
+| --- | --- |
+| app/redux/reducers | Reducers. These are all loaded via app/redux/reducers/Reducers.js |
+| app/redux/sagas | Sagas. These are all loaded via app/redux/sagas/Sagas.js |
+| app/redux/selectors | Selectors. These are used primarily by Actions and Screens |
+| app/redux/shared_actions | Actions that are used in multiple places in the app. Oftentimes, Actions are done in the Features folder, which then call the shared_action equivalent |
+
 ## Application Start
+
+The primary entry point of the app is app/Application.js. New services should be instantiated here.
+
+Custom Actions that need to be run on startup should be Sagas listening to the STORE_INITIALIZED action. However, if you need something run BEFORE that action, you can do so in app/redux/Store.js.
+
+Data is loaded from the local store via redux-persist in app/redux/Store.js. _**When creating new reducers, it's important to specify via the transforms which data is to be persisted and which data is to be ignored.**_
