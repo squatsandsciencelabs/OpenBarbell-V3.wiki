@@ -61,7 +61,7 @@ There may be times where a set follows none of these rules. These are bugs, some
 
 This is the data that the OpenBarbell device sends directly to the app. It's basically a bunch of numbers sent AFTER a rep is complete; the app does not receive them mid rep. The OpenBarbell device only records the data for the concentric portion of the lift.
 
-Note that each OpenBarbell version (v1, v2, v3) has different formats to its numbers. The numbers are all stored as Strings (if this is not the case, please inform the team). The app uses the very first flag to determine which OpenBarbell version is being used.
+Note that each OpenBarbell version (v1, v2, v3) has different formats to its numbers. The numbers are all stored as Strings (if this is not the case, please inform the team). The app uses the very first flag to determine which OpenBarbell version is being used. For those working on the open source app, use app/utility/transforms/RepDataMap.js to convert the array data into metrics like velocity.
 
 See [this description](https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V3-FAQ#edit-for-new-protocol-bluetooth-communication) on the wiki. Note that while the formats described in the wiki are for V1, the way the data works is still accurate for V3s.
 
