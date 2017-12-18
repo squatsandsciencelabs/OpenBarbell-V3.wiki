@@ -48,16 +48,16 @@ There may be times where a set follows none of these rules. These are bugs, some
 
 | **FIELD NAME** | **DESCRIPTION** |
 | -------------- | --------------- |
-| **isValid** | Boolean that describes whether the rep is valid. The app checks for invalid by seeing if certain flags are in the correct positions. See Section 3: OpenBarbell Data Format. Should never be null. |
+| **isValid** | Boolean that describes whether the rep is valid. The app checks for invalid by seeing if certain flags are in the correct positions. See [Section 3: OpenBarbell Raw Data Format](#section-3-openbarbell-raw-data-format). Should never be null. |
 | **removed** | Boolean that describes whether the rep is removed. Users often remove reps that result from attaching the OpenBarbell roller hook to the Barbell. Should never be null. |
 | **hardware** _(newer app releases)_ | **'android'** or **'ios'**. Important to know as there’s a chance there are issues / bugs specific to the hardware. Should never be null. |
 | **appVersion** _(newer app releases)_ | Looks like **'3.2.3'**. Note that we do not have any version 2s, we went from v1 to v3 in order to keep the app version number coinciding with the hardware version number. Should never be null. |
 | **deviceName** _(newer app releases)_ | Looks like **'OB 3215'**. Describes which OpenBarbell was used to collect that data. Interesting as it's possible (unlikely) people use multiple OpenBarbells even for the same set. Should never be null. Note that all V1s are from 1000-1999, all V2s are from 2000-2999, and all V3s are from 3000-3999.
 | **deviceIdentifier** _(newer app releases)_ | A string describing the hardware's MAC address. Should never be null. |
-| **time** _(newer app releases)_ | It is a string that is formatted based on the local phone/hardware and used to calculate the set's start and end time. Special Note: Start Time Oddities |
+| **time** _(newer app releases)_ | It is a string that is formatted based on the local phone/hardware and used to calculate the set's start and end time. [Special Note: Start Time Oddities](#special-note-start-time-oddities) |
 | **data** | An array of OpenBarbell data. Should not be null unless it's a bug. See Section 3: OpenBarbell Data Format |
 
-## SECTION 3: OPENBARBELL DATA FORMAT
+## SECTION 3: OPENBARBELL RAW DATA FORMAT
 
 This is the data that the OpenBarbell device sends directly to the app. It's basically a bunch of numbers sent AFTER a rep is complete; the app does not receive them mid rep. The OpenBarbell device only records the data for the concentric portion of the lift.
 
