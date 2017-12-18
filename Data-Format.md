@@ -57,7 +57,7 @@ There may be times where a set follows none of these rules. These are bugs, some
 | **time** _(newer app releases)_ | It is a string that is formatted based on the local phone/hardware and used to calculate the set's start and end time. Special Note: Start Time Oddities |
 | **data** | An array of OpenBarbell data. Should not be null unless it's a bug. See Section 3: OpenBarbell Data Format |
 
-### SECTION 3: OPENBARBELL DATA FORMAT
+## SECTION 3: OPENBARBELL DATA FORMAT
 
 This is the data that the OpenBarbell device sends directly to the app. It's basically a bunch of numbers sent AFTER a rep is complete; the app does not receive them mid rep. The OpenBarbell device only records the data for the concentric portion of the lift.
 
@@ -137,18 +137,18 @@ See the following description on the wiki. Note that while the formats described
 * -6789 (End Bulk Data)
 * Battery Charge
 
-## Special Note: Peak Velocity Location
+### Special Note: Peak Velocity Location
 This is the point of your lift where your peak velocity was recorded. So if it's 70% then 70% of the way through your lift was your peak velocity.
 
-# SECTION 4: UNDERSTANDING BULK DATA
+## SECTION 4: UNDERSTANDING BULK DATA
 
 See the following description on the wiki. Note that while the formats described in the wiki are for V1, the way bulk data works is still accurate for V3s. https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V3-FAQ#edit-for-new-protocol-bluetooth-communication
 
-## Special Note: Bulk Data Mode
+### Special Note: Bulk Data Mode
 The hardware has the ability to turn on higher precision for the bulk data. The app currently does not enable this as it would severely impact how long the OpenBarbell device took to calculate and send that data to the phone. The option might be made available in the near future.
 
-## Special Note: Bulk Data Truncation Bug
+### Special Note: Bulk Data Truncation Bug
 Older versions of the app truncated all numbers to two decimal points. This worked well for say velocities, but it also invalidated the recorded bulk data as bulk data needed more precision. Newer versions of the app resolved this.
 
-## Special Note: Other Bulk Data Bugs
+### Special Note: Other Bulk Data Bugs
 There are bugs that we have not resolved where the velocities are off. This can be seen in the bulk data where there is sudden acceleration or deceleration beyond what's normal. It is likely an issue with the hardware or firmware.
