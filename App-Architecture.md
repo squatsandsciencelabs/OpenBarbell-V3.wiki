@@ -17,9 +17,9 @@ OpenBarbell is a React Native application with Redux architecture, npm package m
 | Term | Description|
 | --- | --- |
 | **Action** | A Redux action that is passed to the Store each time an event happens and triggers everything |
-| **Action Creator** | A function that returns an Action |
+| **Action Creator** | A function that returns an Action. All Action Creators end in Actions.js, for example HistoryActions.js |
 | **Store** | The Redux global store which contains the entire state of the application |
-| **Screen** | The middleman between the View and the rest of the application. It translates data from the Store into a View's props, and also links Actions to the View's props. |
+| **Screen** | The middleman between the View and the rest of the application. It translates data from the Store into a View's props, and also links Actions to the View's props. All Screens end in Screen.js, so for example WorkoutScreen.js |
 | **View** | Renders onto the screen and inherits from Component or PureComponent. This is the only part of the codebase that is React Native. |
 | **Reducer** | A Redux reducer that takes the Store, applies the Action to it, and returns the new state. Reducers also essentially define the structure of the Store. See [Data Format](https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-Data-Storage-Format) for more information |
 | **Selector** | Convenience functions that convert data from the Store into concrete values. Also used for sorting, searching, and transforming data |
