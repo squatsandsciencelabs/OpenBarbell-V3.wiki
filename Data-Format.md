@@ -1,4 +1,4 @@
-# SECTION 1: JSON DATA FORMAT
+## SECTION 1: JSON DATA FORMAT
 
 This section describes the data format for the JSON that is stored in our MongoDB and also reflects closely with the state of the Sets Reducer in the Redux Store of the app.
 
@@ -24,14 +24,14 @@ Note that because of changes across versions of the app, certain parts of the fo
 | **videoType** _(newer app releases)_ | **Null** or **'commentary'** or **'lift'**. Lift describes a video recorded for the working set. Commentary describes a video recorded after the set was already done. |
 | **reps** | An array of reps. See Section 2: Rep Data Format. Should not be null unless it's a bug. See [Special Note: Other Format Oddities](special-note-start-time-oddities) |
 
-## Special Note: Start Time Oddities
+### Special Note: Start Time Oddities
 * Start time and end time was previously calculated as a single date via startTime and endTime. However, this proved inaccurate for calculating rest times if a rep was removed (it wouldn't change) and didn't account for sets with no reps (a feature we decided to allow later on). True start and end time is therefore calculated based on this priority order.
 * If there are reps, use the first valid not-removed rep's time property as the start time and the last valid not-removed rep's time property as the end time.
 * If there are none of the above, then use initialStartTime as the start time and nothing as the end time.
 * If that doesn't exist, then use startTime and endTime as the start and end time respectively.
 * Furthermore, all time formats use the basic JavaScript Date. It is therefore formatted based on whatever the local device specifies it should be and is NOT consistent across every single set. The app parses the string back into a Date as needed.
 
-## Special Note: Removed Oddities
+### Special Note: Removed Oddities
 * Older versions of the app actively calculated and used the removed property of a set. However, as what determined that a rep was removed changed over time, the removed property got dropped in favor of calculating removed from the data itself. Removed sets are now determined by the following logic.
 * exercise must be null or ''
 * rpe must be null or ''
@@ -41,10 +41,10 @@ Note that because of changes across versions of the app, certain parts of the fo
 * tags must be empty or not exist
 * reps must be empty or all removed/invalid
 
-## Special Note: Other Format Oddities
+### Special Note: Other Format Oddities
 There may be times where a set follows none of these rules. These are bugs, some because a few of our users had test versions of the app, others because it was legitimately a bug in the app recording data that was fixed in later versions. For example, there are certain sets with just videos and nothing else, which are clearly bugs.
 
-# SECTION 2: REP DATA FORMAT
+## SECTION 2: REP DATA FORMAT
 
 | **FIELD NAME** | **DESCRIPTION** |
 | -------------- | --------------- |
@@ -57,7 +57,7 @@ There may be times where a set follows none of these rules. These are bugs, some
 | **time** _(newer app releases)_ | It is a string that is formatted based on the local phone/hardware and used to calculate the set's start and end time. Special Note: Start Time Oddities |
 | **data** | An array of OpenBarbell data. Should not be null unless it's a bug. See Section 3: OpenBarbell Data Format |
 
-## SECTION 3: OPENBARBELL DATA FORMAT
+### SECTION 3: OPENBARBELL DATA FORMAT
 
 This is the data that the OpenBarbell device sends directly to the app. It's basically a bunch of numbers sent AFTER a rep is complete; the app does not receive them mid rep. The OpenBarbell device only records the data for the concentric portion of the lift.
 
