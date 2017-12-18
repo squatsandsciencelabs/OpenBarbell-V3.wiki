@@ -2,7 +2,7 @@
 
 OpenBarbell is a React Native application with Redux architecture, npm package manager, and Jest unit tests. Redux is a unidirectional architecture that utilizes a single store that contains the entire application state. VSCode is recommended for the IDE and Reactotron for debugging.
 
-Resources are linked below.
+### Resources:
 * [React Native](https://facebook.github.io/react-native/)
 * [React Native Github](https://github.com/facebook/react-native)
 * [Redux](https://redux.js.org/)
@@ -16,15 +16,15 @@ Resources are linked below.
 
 | Term | Description|
 | --- | --- |
-| Action | A Redux action that is passed to the Store each time an event happens and triggers everything |
-| Action Creator | A function that returns an Action |
-| Store | The Redux global store which contains the entire state of the application |
-| Screen | The middleman between the View and the rest of the application. It translates data from the Store into a View's props, and also links Actions to the View's props. |
-| View | Renders onto the screen and inherits from Component or PureComponent. This is the only part of the codebase that is React Native. |
-| Reducer | A Redux reducer that takes the Store, applies the Action to it, and returns the new state |
-| Selector | Convenience functions that convert data from the Store into concrete values. Also used for sorting, searching, and transforming data |
-| Saga | A generator function that adds side effects to Actions |
-| Thunk | A special Action that can run asynchronous code. Used primarily to pull data from the Store needed to complete the action or the analytics. RARELY used for side effects, which are specifically when it wouldn't work in a Saga due to a technical limitation (IE: background mode) |
+| **Action** | A Redux action that is passed to the Store each time an event happens and triggers everything |
+| **Action Creator** | A function that returns an Action |
+| **Store** | The Redux global store which contains the entire state of the application |
+| **Screen** | The middleman between the View and the rest of the application. It translates data from the Store into a View's props, and also links Actions to the View's props. |
+| **View** | Renders onto the screen and inherits from Component or PureComponent. This is the only part of the codebase that is React Native. |
+| **Reducer** | A Redux reducer that takes the Store, applies the Action to it, and returns the new state |
+| **Selector** | Convenience functions that convert data from the Store into concrete values. Also used for sorting, searching, and transforming data |
+| **Saga** | A generator function that adds side effects to Actions |
+| **Thunk** | A special Action that can run asynchronous code. Used primarily to pull data from the Store needed to complete the action or the analytics. RARELY used for side effects, which are specifically when it wouldn't work in a Saga due to a technical limitation (IE: background mode) |
 
 ## Folder Structure
 
