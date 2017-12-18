@@ -62,6 +62,10 @@ A: Turn on your OpenBarbell device and look for the unit number on the screen as
 
 <h3>DATA</h3>
 
+<strong> What are these Big Metrics? </strong>
+
+ These are training metrics based on your lifting data! For specifics, see <a href="http://squatsandscience.com/metrics/">here</a>.
+
 <strong> What do you guys do with my data? </strong>
 
  We store our data on our servers so you can access them anywhere! We are also performing anonymous analysis on the data to help develop new features.
