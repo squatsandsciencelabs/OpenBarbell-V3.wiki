@@ -33,13 +33,13 @@ Note that because of changes across versions of the app, certain parts of the fo
 
 ### Special Note: Removed Oddities
 * Older versions of the app actively calculated and used the removed property of a set. However, as what determined that a rep was removed changed over time, the removed property got dropped in favor of calculating removed from the data itself. Removed sets are now determined by the following logic.
-* exercise must be null or ''
-* rpe must be null or ''
-* weight must be null or ''
-* videoFileType must be null or not exist
-* videoFileURL must be null or not exist
-* tags must be empty or not exist
-* reps must be empty or all removed/invalid
+* **exercise** must be null or ''
+* **rpe** must be null or ''
+* **weight** must be null or ''
+* **videoFileType** must be null or not exist
+* **videoFileURL** must be null or not exist
+* **tags** must be empty or not exist
+* **reps** must be empty or all removed/invalid
 
 ### Special Note: Other Format Oddities
 There may be times where a set follows none of these rules. These are bugs, some because a few of our users had test versions of the app, others because it was legitimately a bug in the app recording data that was fixed in later versions. For example, there are certain sets with just videos and nothing else, which are clearly bugs.
