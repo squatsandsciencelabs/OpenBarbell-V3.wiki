@@ -1,11 +1,28 @@
 ## General Information
 
-OpenBarbell is a React Native application with Redux architecture, npm package manager, and Jest unit tests. Resources are linked below.
+OpenBarbell is a React Native application with Redux architecture, npm package manager, and Jest unit tests. Redux is a unidirectional architecture that utilizes a single store that contains the entire application state. VSCode is recommended for the IDE and Reactotron for debugging. Resources are linked below.
 * [React Native](https://facebook.github.io/react-native/)
 * [React Native Github](https://github.com/facebook/react-native)
 * [Redux](https://redux.js.org/)
 * [Redux Github](https://github.com/reactjs/redux)
 * [Jest](https://facebook.github.io/jest/)
+* [VSCode](https://code.visualstudio.com/)
+* [VSCode React Native Extension](https://github.com/Microsoft/vscode-react-native)
+* [Reactotron](https://github.com/infinitered/reactotron)
+
+## Terminology
+
+| Term | Description|
+| --- | --- |
+| Action | A Redux action that is passed to the Store each time an event happens and triggers everything |
+| Action Creator | A function that returns an Action |
+| Store | The Redux global store which contains the entire state of the application |
+| Screen | The middleman between the View and the rest of the application. It translates data from the Store into a View's props, and also links Actions to the View's props. |
+| View | Renders onto the screen and inherits from Component or PureComponent. This is the only part of the codebase that is React Native. |
+| Reducer | A Redux reducer that takes the Store, applies the Action to it, and returns the new state |
+| Selector | Convenience functions that convert data from the Store into concrete values. Also used for sorting, searching, and transforming data |
+| Saga | A generator function that adds side effects to Actions |
+| Thunk | A special Action that can run asynchronous code. Used primarily to pull data from the Store needed to complete the action or the analytics. RARELY used for side effects, which are specifically when it wouldn't work in a Saga due to a technical limitation (IE: background mode) |
 
 ## Folder Structure
 
@@ -17,5 +34,14 @@ OpenBarbell is a React Native application with Redux architecture, npm package m
 | android/ | Android native code. Custom code is mostly BlueTooth |
 | app/ | React Native and Redux code |
 | ios/ | iOS native code. Custom code is mostly BlueTooth |
+
+### app/
+
+| Folder | Description|
+| --- | --- |
+| app/appearance | Images and stylesheets. Stylesheet is deprecated |
+| app/configs | Configuration files for Navigation, Reactotron debugging, and the app itself |
+| app/constants / | Constants used throughout the app |
+| app/features / | Action Creators, Screens, and Views for specific pages in the app such as **History** or **Workout**. Note that the Action Creators may call shared action creators located at app/redux/shared_actions, and that Views can use shared features located at app/shared_features. Features are generally larger than shared elements |
 
 ## Application Start
