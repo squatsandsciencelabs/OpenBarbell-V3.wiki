@@ -47,7 +47,7 @@ OpenBarbell is a React Native application with Redux architecture, npm package m
 | app/features/ | Action Creators, Screens, and Views for specific pages in the app such as **History** or **Workout**. Note that the Action Creators may call shared action creators located at **app/redux/shared_actions**, and that Views can use shared features located at **app/shared_features**. Features are generally larger than shared elements |
 | app/redux/ | Contains Reducers, Sagas, Selectors, and Shared Actions |
 | app/services/ | Services used by Actions, Sagas, and Thunks. Examples include Firebase, API connection, and Bluetooth. |
-| app/shared_features/ | Features that are reused in different areas of the app, specifically by feature in the app/features folder. An example is the **set_card**, which is used in both Workout and History
+| app/shared_features/ | Features that are reused in different areas of the app, specifically by feature in the **app/features** folder. An example is the **set_card**, which is used in both Workout and History
 | app/utility/ | Contains utility functions, for example Permissions or Data Transforms. |
 
 ### app/redux/
