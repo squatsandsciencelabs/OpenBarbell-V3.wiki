@@ -1,12 +1,13 @@
 ## General Information
 
-OpenBarbell is a React Native application with Redux architecture, npm package manager, and Jest unit tests. Redux is a unidirectional architecture that utilizes a single store that contains the entire application state. VSCode is recommended for the IDE and Reactotron for debugging.
+OpenBarbell is a React Native application with Redux architecture, Thunks and Sagas for side effects, npm package manager, and Jest unit tests. Redux is a unidirectional architecture that utilizes a single store that contains the entire application state. VSCode is recommended for the IDE and Reactotron for debugging.
 
 ### Resources:
 * [React Native](https://facebook.github.io/react-native/)
 * [React Native Github](https://github.com/facebook/react-native)
 * [Redux](https://redux.js.org/)
 * [Redux Github](https://github.com/reactjs/redux)
+* [Sagas](https://github.com/redux-saga/redux-saga)
 * [Jest](https://facebook.github.io/jest/)
 * [VSCode](https://code.visualstudio.com/)
 * [VSCode React Native Extension](https://github.com/Microsoft/vscode-react-native)
@@ -23,7 +24,7 @@ OpenBarbell is a React Native application with Redux architecture, npm package m
 | **View** | Renders onto the screen and inherits from Component or PureComponent. This is the only part of the codebase that is React Native. |
 | **Reducer** | A Redux reducer that takes the Store, applies the Action to it, and returns the new state. Reducers also essentially define the structure of the Store. See [Data Format](https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-Data-Storage-Format) for more information |
 | **Selector** | Convenience functions that convert data from the Store into concrete values. Also used for sorting, searching, and transforming data |
-| **Saga** | A generator function that adds side effects to Actions |
+| **Saga** | A generator function that adds side effects to Actions. See the [redux-saga Github](https://github.com/redux-saga/redux-saga) for details |
 | **Thunk** | A special Action that can run asynchronous code. Used primarily to pull data from the Store needed to complete the action or the analytics. RARELY used for side effects, which are specifically when it wouldn't work in a Saga due to a technical limitation (IE: background mode) |
 
 ## Folder Structure
