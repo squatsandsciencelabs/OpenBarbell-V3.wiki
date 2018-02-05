@@ -137,6 +137,9 @@ See [this description](https://github.com/squatsandsciencelabs/OpenBarbell-V3/wi
 * -6789 (End Bulk Data)
 * Battery Charge
 
+### Special Note: Invalid Reps
+In newer versions of the app, a start flag is received in the middle of receiving rep data from the device, all previous data in the queue is dumped as an invalid rep. Older versions of the app would trash that data.
+
 ### Special Note: Peak Velocity Location
 This is the point of your lift where your peak velocity was recorded. So if it's 70% then 70% of the way through your lift was your peak velocity.
 
