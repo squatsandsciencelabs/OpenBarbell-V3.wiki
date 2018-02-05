@@ -108,7 +108,7 @@ See [this description](https://github.com/squatsandsciencelabs/OpenBarbell-V3/wi
 * Battery Charge
 
 ### OBV3 Data Format
-* -3456 (Start Message)
+* -3456 (Start Message) (can also be -3456.0)
 * Rep Number
 * Avg Velocity (m/s)
 * Range of Motion (mm)
