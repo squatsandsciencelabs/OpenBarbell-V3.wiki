@@ -66,76 +66,76 @@ Note that each OpenBarbell version (v1, v2, v3) has different formats to its num
 See [this description](https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V3-FAQ#edit-for-new-protocol-bluetooth-communication) on the wiki. Note that while the formats described in the wiki are for V1, the way the data works is still accurate for V3s.
 
 ### OBV1 Data Format
-* -1234 (Start Message)
-* Rep Number
-* Avg Velocity (m/s)
-*  Range of Motion (mm)
-* Peak Velocity (m/s)
-* Peak Velocity Location (%)
-* -9999 (Start Bulk Data Settings Transmission)
-* Number of Ticks Counted
-* Precision of Compressed Values
-* -9876 (Start Bulk Data)
-* BULK DATA (UNKNOWN LENGTH)
-* -6789 (End Bulk Data)
-* Battery Charge
+1. -1234 (Start Message)
+1. Rep Number
+1. Avg Velocity (m/s)
+1.  Range of Motion (mm)
+1. Peak Velocity (m/s)
+1. Peak Velocity Location (%)
+1. -9999 (Start Bulk Data Settings Transmission)
+1. Number of Ticks Counted
+1. Precision of Compressed Values
+1. -9876 (Start Bulk Data)
+1. BULK DATA (UNKNOWN LENGTH)
+1. -6789 (End Bulk Data)
+1. Battery Charge
 
 ### OBV2 Data Format
-* -2345 (Start Message)
-* Rep Number
-* Avg Velocity (m/s)
-* Range of Motion (mm)
-* Peak Velocity (m/s)
-* Peak Velocity Location (%)
-* -2121 (Start OBV2 Extra Data)
-* Duration of Rep (microseconds)
-* Time between Reps (minutes)
-* Timestamp of Rep Completion (microseconds)
-* Amount of time "waiting" in rep (microseconds)
-* Slowest Instantaneous Velocity Allowable (microseconds)
-* Amount of Time the Backlight is allowed to stay on (microseconds)
-* Minimum allowable Rep Length (micrometers)
-* Is data compression enabled for Bulk Data (bool)
-* Is filtration enabled for bulk data (bool)
-* Code Version
-* Unit Number
-* -9999 (Start Bulk Data Settings Transmission)
-* Number of Ticks Counted
-* Precision of Compressed Values
-* -9876 (Start Bulk Data)
-* BULK DATA (UNKNOWN LENGTH)
-* -6789 (End Bulk Data)
-* Battery Charge
+1. -2345 (Start Message)
+1. Rep Number
+1. Avg Velocity (m/s)
+1. Range of Motion (mm)
+1. Peak Velocity (m/s)
+1. Peak Velocity Location (%)
+1. -2121 (Start OBV2 Extra Data)
+1. Duration of Rep (microseconds)
+1. Time between Reps (minutes)
+1. Timestamp of Rep Completion (microseconds)
+1. Amount of time "waiting" in rep (microseconds)
+1. Slowest Instantaneous Velocity Allowable (microseconds)
+1. Amount of Time the Backlight is allowed to stay on (microseconds)
+1. Minimum allowable Rep Length (micrometers)
+1. Is data compression enabled for Bulk Data (bool)
+1. Is filtration enabled for bulk data (bool)
+1. Code Version
+1. Unit Number
+1. -9999 (Start Bulk Data Settings Transmission)
+1. Number of Ticks Counted
+1. Precision of Compressed Values
+1. -9876 (Start Bulk Data)
+1. BULK DATA (UNKNOWN LENGTH)
+1. -6789 (End Bulk Data)
+1. Battery Charge
 
 ### OBV3 Data Format
-* -3456 (Start Message) (can also be -3456.0)
-* Rep Number
-* Avg Velocity (m/s)
-* Range of Motion (mm)
-* Peak Velocity (m/s)
-* Peak Velocity Location (%)
-* Peak Acceleration (this is unused in the app as we weren't able to validate it in time)
-* Duration of Rep (microseconds)
-* Time between Reps (minutes - this appears to be not working for V3s)
-* Timestamp of Rep Completion (microseconds)
-* Timestamp of time "waiting" in rep (microseconds)
-* Slowest Instantaneous Velocity Allowable (microseconds)
-* Amount of Time the Backlight is allowed to stay on (microseconds)
-* Minimum allowable Rep Length (micrometers)
-* Is data compression enabled for Bulk Data (bool)
-* Is filtration enabled for bulk data (bool)  
-* Code Version 
-* Unit Number
-* LED Color (RGB)
-* Brightness (%)
-* Low Power Brightness (%)
-* -9999 (Flag Bulk Data Settings)
-* Number of Ticks Counted
-* Precision of Compressed Values
-* -9876 (Start Bulk Data)
-* BULK DATA (UNKNOWN LENGTH)
-* -6789 (End Bulk Data)
-* Battery Charge
+1. -3456 (Start Message) (can also be -3456.0)
+1. Rep Number
+1. Avg Velocity (m/s)
+1. Range of Motion (mm)
+1. Peak Velocity (m/s)
+1. Peak Velocity Location (%)
+1. Peak Acceleration (this is unused in the app as we weren't able to validate it in time)
+1. Duration of Rep (microseconds)
+1. Time between Reps (minutes - this appears to be not working for V3s)
+1. Timestamp of Rep Completion (microseconds)
+1. Timestamp of time "waiting" in rep (microseconds)
+1. Slowest Instantaneous Velocity Allowable (microseconds)
+1. Amount of Time the Backlight is allowed to stay on (microseconds)
+1. Minimum allowable Rep Length (micrometers)
+1. Is data compression enabled for Bulk Data (bool)
+1. Is filtration enabled for bulk data (bool)  
+1. Code Version 
+1. Unit Number
+1. LED Color (RGB)
+1. Brightness (%)
+1. Low Power Brightness (%)
+1. -9999 (Flag Bulk Data Settings)
+1. Number of Ticks Counted
+1. Precision of Compressed Values
+1. -9876 (Start Bulk Data)
+1. BULK DATA (UNKNOWN LENGTH)
+1. -6789 (End Bulk Data)
+1. Battery Charge
 
 ### Special Note: Invalid Reps
 In newer versions of the app, a start flag is received in the middle of receiving rep data from the device, all previous data in the queue is dumped as an invalid rep. Older versions of the app would trash that data.
