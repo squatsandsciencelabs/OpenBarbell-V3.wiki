@@ -143,6 +143,9 @@ In newer versions of the app, a start flag is received in the middle of receivin
 ### Special Note: Peak Velocity Location
 This is the point of your lift where your peak velocity was recorded. So if it's 70% then 70% of the way through your lift was your peak velocity.
 
+### Special Note: Infinity
+In the OpenBarbell app, Infinity (which is a result of a hardware bug) will be stored as Infinity. However, data coming from RepOne Alpha versions will replace Infinity with -1. -1 therefore can sometimes mean Infinity.
+
 ## SECTION 4: UNDERSTANDING BULK DATA
 
 See [this description](https://github.com/squatsandsciencelabs/OpenBarbell-V3/wiki/OpenBarbell-V3-FAQ#edit-for-new-protocol-bluetooth-communication) on the wiki. Note that while the formats described in the wiki are for V1, the way bulk data works is still accurate for V3s.
